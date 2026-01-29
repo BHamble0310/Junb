@@ -1,0 +1,789 @@
+# Gradle配置
+gradle:
+  name: 保险/保险业务
+  desc: 保险业务azkaban任务
+# azkaban参数
+azkaban:
+  # azkaban任务全局配置配置
+  config:
+    # 配置全局重试次数。未配置时，使用默认值 1
+    retry: 2
+    # 配置全局默认email
+    email: shuyw@gzjunbo.net
+  # 配置全局yarn-spark driver参数
+  driver:
+    # driver内存占用。未配置时，使用默认值1G
+    memory: 5G
+  # 配置全局yarn-spark执行器参数 未配置时，使用默认值 1 5 1
+  executor:
+    memory: 3G
+    executors: 3
+    cores: 3
+# 应用配置
+app:
+  author: 黎海 # 主要负责人
+  version: 2.1.0 # 版本号
+  date: 2023-04-10 #更新日期
+  # 告警配置
+  alert:
+    open: true # 是否开启告警
+    type: feishu # 告警类型
+    config:
+      feishu: # 钉钉配置
+        token: 0e4e1ce5-3352-4d41-b013-bb1d6916a557
+        keyword: 分析告警
+        at:
+          - 17377063404 # 黎海
+flows:
+#  - name: insurance-TkBighealth
+#    config:
+#      retry: 2
+#    app:
+#      deploy-mode: client
+#      date: 2022-11-03 #更新日期
+#    nodes:
+#      - name: insurance-TkBighealth-order-stat
+#        job:
+#          name: 保险泰康大健康
+#        app:
+#          name: ScopeTkBighealthOrderStat
+#          param: --start-time last5 --end-time now
+#          author: 邝灼均
+
+#  - name: insurance-long-insurance
+#    config:
+#      retry: 2
+#    app:
+#      deploy-mode: client
+#      date: 2022-11-14 #更新日期
+#    nodes:
+#      - name: insurance-long-insurance-order-stat
+#        job:
+#          name: 保险长险订单统计
+#        app:
+#          name: ScopeLongInsuranceOrderStat
+#          param: --start-time 2022-05-01 --end-time now
+#          author: 邝灼均
+
+  - name: insurance-inside-user
+    config:
+      retry: 2
+    app:
+      deploy-mode: client
+      date: 2022-12-31 #更新日期
+    nodes:
+      - name: insurance-inside-user
+        job:
+          name: 内部用户信息库
+        app:
+          name: ScopeInsideUserInfo
+          param: --start-time last1 --end-time now
+          author: 邝灼均
+
+  - name: insurance-premiun
+    driver:
+    executor:
+      memory: 12G
+      executors: 5
+      cores: 5
+    config:
+      retry: 2
+    app:
+      deploy-mode: client
+      alert:
+        config:
+          feishu:
+            at:
+              - 13824002445
+    nodes:
+      - name: ScopeTkCompanyRenewIssueOrderEtl
+        job:
+          name: 泰康订单清洗表
+        app:
+          name: ScopeTkCompanyRenewIssueOrderEtl
+          param: --start-time 2022-01-01 --end-time now
+          author: 郭圳南
+          email: chenzy@gzjunbo.net
+      - name: ScopeTkCompanyRenewIssueNew
+        depends-on:
+          - ScopeTkCompanyRenewIssueOrderEtl
+        job:
+          name: 保险续费期次表
+        app:
+          name: ScopeTkCompanyRenewIssueNew
+          param: --start-time 2022-01-01 --end-time now
+
+
+
+  - name: insurance-offline-import
+    nodes:
+      - name: ScopeTdSmsExtendData
+        job:
+          name: 线下导入表-清洗及扩展日期数据
+        app:
+          name: ScopeTdSmsExtendData
+          param: --start-time 2022-01-01 --end-time now
+          author: 郭圳南
+
+      - name: ScopeImportModelInfo
+        job:
+          name: 线下导入表-清洗供应商排期表
+        app:
+          name: ScopeImportModelInfo
+          param: --start-time 2022-01-01 --end-time now
+          author: 郭圳南
+
+#  - name: OutCallMonitoringMetrics
+#    nodes:
+#      - name: ScopeOutCallMonitoringMetrics
+#        job:
+#          name: 外呼监测指标报表
+#        app:
+#          name: ScopeOutCallMonitoringMetrics
+#          param: --start-time 2023-05-01 --end-time now
+#          author: 郭圳南
+
+  - name: insurance-order-info-ETL-realtime-last15
+    driver:
+      memory: 6G
+    executor:
+      memory: 12G
+      executors: 6
+      cores: 6
+    config:
+      retry: 3
+    app:
+      deploy-mode: client
+    nodes:
+      - name: ScopeInsuranceOrderInfo
+        job:
+          name: 泰康保险订单表清洗
+        app:
+          name: ScopeInsuranceOrderInfo
+          param: --start-time last15 --end-time last1
+          author: 郭圳南
+
+      - name: ScopeTkInsuranceOrder
+        depends-on:
+          - ScopeInsuranceOrderInfo
+        job:
+          name: 保险短信订单表
+        app:
+          name: ScopeTkInsuranceOrder
+          param: --start-time last30 --end-time last1
+          author: 郭圳南
+          email: guozhn@gzjunbo.net
+
+  - name: insurance-order-info-ETL-history
+    driver:
+      memory: 15G
+    executor:
+      memory: 15G
+      executors: 5
+      cores: 5
+    config:
+      retry: 3
+    app:
+      deploy-mode: client
+    nodes:
+      - name: insurance-order-info-2022
+        job:
+          name: 泰康保险订单表清洗
+        app:
+          name: ScopeInsuranceOrderInfo
+          param: --start-time 2022-05-01 --end-time 2022-12-31
+          author: 邝灼均
+
+      - name: insurance-order-info-2023
+        job:
+          name: 泰康保险订单表清洗
+        app:
+          name: ScopeInsuranceOrderInfo
+          param: --start-time 2023-01-01 --end-time 2023-12-31
+          author: 邝灼均
+
+      - name: insurance-order-info-202406
+        job:
+          name: 泰康保险订单表清洗
+        app:
+          name: ScopeInsuranceOrderInfo
+          param: --start-time 2024-01-01 --end-time 2024-06-30
+          author: 邝灼均
+
+      - name: insurance-order-info-now
+        job:
+          name: 泰康保险订单表清洗
+        app:
+          name: ScopeInsuranceOrderInfo
+          param: --start-time 2024-07-01 --end-time now
+          author: 邝灼均
+
+      - name: clue-push
+        depends-on:
+          - insurance-order-info-2022
+          - insurance-order-info-2023
+          - insurance-order-info-202406
+          - insurance-order-info-now
+        job:
+          name: 线索推送
+        app:
+          name: ScopeInsuranceClueStatPush
+          param: --start-time last30 --end-time last1
+          author: 邝灼均
+
+      - name: ScopeTkInsuranceOrder
+        depends-on:
+          - insurance-order-info-now
+        job:
+          name: 保险短信订单表
+        app:
+          name: ScopeTkInsuranceOrder
+          param: --start-time last60 --end-time now
+          author: 郭圳南
+          email: guozhn@gzjunbo.net
+
+
+#  - name: ScopeInsuranceMediaDi-last
+#    config:
+#      retry: 3
+#    app:
+#      deploy-mode: client
+#    executor:
+#      memory: 3G
+#      executors: 3
+#      cores: 3
+#    nodes:
+#      - name: ScopeInsuranceMediaDi
+#        job:
+#          name: 短险—媒体报表-最近三天
+#        app:
+#          name: ScopeInsuranceMediaDi
+#          param: --start-time last3 --end-time last1
+#          author: 梁俊杰
+#          email: liangjj@gzjunbo.net
+#      - name: ScopeInsuranceMediaAccountDi
+#        job:
+#          name: 短险—媒体账号报表-最近三天
+#        app:
+#          name: ScopeInsuranceMediaAccountDi
+#          param: --start-time last3 --end-time last1
+#          author: 梁俊杰
+#          email: liangjj@gzjunbo.net
+
+
+#  - name: ScopeInsuranceMediaDi-now
+#    config:
+#      retry: 3
+#    app:
+#      deploy-mode: client
+#    executor:
+#      memory: 3G
+#      executors: 3
+#      cores: 3
+#    nodes:
+#      - name: ScopeInsuranceMediaDi
+#        job:
+#          name: 短险—媒体报表-当天实时
+#        app:
+#          name: ScopeInsuranceMediaDi
+#          param: --start-time now --end-time now
+#          author: 梁俊杰
+#          email: liangjj@gzjunbo.net
+
+  - name: ScopeInsuranceMcnDi
+    config:
+      retry: 3
+    app:
+      deploy-mode: client
+    executor:
+      memory: 3G
+      executors: 3
+      cores: 3
+    nodes:
+      - name: ScopeInsuranceMcnDi
+        job:
+          name: 短险—MCN报表
+        app:
+          name: ScopeInsuranceMcnDi
+          param: --start-time last2 --end-time now
+          author: 梁俊杰
+          email: liangjj@gzjunbo.net
+
+#  - name: ScopeInsuranceScenarioReport
+#    config:
+#      retry: 3
+#    app:
+#      deploy-mode: client
+#    executor:
+#      memory: 3G
+#      executors: 3
+#      cores: 4
+#    nodes:
+#      - name: ScopeInsuranceScenarioReport1
+#        job:
+#          name: 短险—场景报表last2
+#        app:
+#          name: ScopeInsuranceScenarioReport
+#          param: --start-time last2 --end-time last2
+#          author: 梁俊杰
+#          email: liangjj@gzjunbo.net
+#
+#      - name: ScopeInsuranceScenarioReport2
+#        depends-on:
+#          - ScopeInsuranceScenarioReport1
+#        job:
+#          name: 短险—场景报表last1
+#        app:
+#          name: ScopeInsuranceScenarioReport
+#          param: --start-time last1 --end-time last1
+#          author: 梁俊杰
+#
+#      - name: ScopeInsuranceScenarioReport3
+#        depends-on:
+#          - ScopeInsuranceScenarioReport2
+#        job:
+#          name: 短险—场景报表now
+#        app:
+#          name: ScopeInsuranceScenarioReport
+#          param: --start-time now --end-time now
+#          author: 梁俊杰
+
+  - name: insurance-order-wide-table
+    config:
+      retry: 3
+    app:
+      deploy-mode: client
+    nodes:
+      - name: insurance-user-info
+        job:
+          name: 保险用户信息库
+        app:
+          name: ScopeInsuranceUserInfo
+          param: --start-time now --end-time now
+          author: 邝灼均
+
+      - name: insurance-trade-info
+        job:
+          name: 保险支付信息
+        app:
+          name: ScopeInsuranceTradeInfo
+          param: --start-time now --end-time now
+          author: 邝灼均
+
+      - name: insurance-order-wide-table-now
+        depends-on:
+          - insurance-user-info
+          - insurance-trade-info
+        job:
+          name: 保险订单宽表
+        app:
+          name: ScopeInsuranceOrderWideTable
+          param: --start-time 2025-01-01 --end-time now
+          author: 邝灼均
+        executor:
+          memory: 10G
+          executors: 8
+          cores: 5
+        driver:
+          memory: 10G
+
+      - name: insurance-order-wide-table-2024-12
+        depends-on:
+          - insurance-user-info
+          - insurance-trade-info
+        job:
+          name: 保险订单宽表
+        app:
+          name: ScopeInsuranceOrderWideTable
+          param: --start-time 2024-07-01 --end-time 2024-12-31
+          author: 邝灼均
+        executor:
+          memory: 10G
+          executors: 8
+          cores: 5
+        driver:
+          memory: 10G
+
+      - name: insurance-order-wide-table-2024-06
+        depends-on:
+          - insurance-user-info
+          - insurance-trade-info
+        job:
+          name: 保险订单宽表
+        app:
+          name: ScopeInsuranceOrderWideTable
+          param: --start-time 2024-01-01 --end-time 2024-06-30
+          author: 邝灼均
+        executor:
+          memory: 10G
+          executors: 8
+          cores: 5
+        driver:
+          memory: 10G
+
+      - name: insurance-order-wide-table-2023
+        depends-on:
+          - insurance-user-info
+          - insurance-trade-info
+        job:
+          name: 保险订单宽表
+        app:
+          name: ScopeInsuranceOrderWideTable
+          param: --start-time 2023-01-01 --end-time 2023-12-31
+          author: 邝灼均
+        executor:
+          memory: 10G
+          executors: 8
+          cores: 5
+        driver:
+          memory: 10G
+
+      - name: insurance-order-wide-table-distinct
+        depends-on:
+          - insurance-order-wide-table-now
+          - insurance-order-wide-table-2024-12
+          - insurance-order-wide-table-2024-06
+          - insurance-order-wide-table-2023
+        job:
+          name: 保险订单宽表-去重
+        app:
+          name: ScopeInsuranceOrderWideTableDistinct
+          author: 伍将
+        executor:
+          memory: 15G
+          executors: 5
+          cores: 5
+        driver:
+          memory: 5G
+
+      - name: insurance-clue-wide-table
+        depends-on:
+          - insurance-order-wide-table-distinct
+        job:
+          name: 保险线索宽表
+        app:
+          name: ScopeInsuranceClueWideTable
+          author: 伍将
+        executor:
+          memory: 15G
+          executors: 8
+          cores: 3
+        driver:
+          memory: 8G
+
+      - name: insurance-clue-report-di
+        depends-on:
+          - insurance-clue-wide-table
+        job:
+          name: 保险线索日报表
+        app:
+          name: ScopeInsuranceClueReportDi
+          author: 伍将
+        executor:
+          memory: 15G
+          executors: 8
+          cores: 3
+        driver:
+          memory: 8G
+
+  - name: SyncFinanceLandingPageFunnelMonitoring
+    nodes:
+      - name: SyncFinanceLandingPageFunnelMonitoring
+        job:
+          name: 积分商城-落地页漏斗监控
+        app:
+          name: SyncFinanceLandingPageFunnelMonitoring
+          param: --start-time last1 --end-time last0
+          author: 梁俊杰
+        executor:
+          memory: 1G
+          executors: 1
+          cores: 1
+        driver:
+          memory: 1G
+
+  - name: ScopeAdsBiInsSmsMaiYuanLinkReportDi
+    config:
+      email: liangjj@gzjunbo.net
+    nodes:
+      - name: ScopeAdsBiInsSmsMaiYuanLinkReportDi
+        job:
+          name: ScopeAdsBiInsSmsMaiYuanLinkReportDi
+        app:
+          name: ScopeAdsBiInsSmsMaiYuanLinkReportDi
+          param: --start-time last7 --end-time last1
+          author: 梁俊杰
+
+
+  - name: ScopeInsuranceMediaAccountRealTimeDi
+    config:
+      email: liangjj@gzjunbo.net
+    nodes:
+      - name: ScopeInsuranceMediaAccountRealTimeDi
+        job:
+          name: ScopeInsuranceMediaAccountRealTimeDi
+        app:
+          name: ScopeInsuranceMediaAccountRealTimeDi
+          param: --start-time last0 --end-time last0
+
+
+  - name: ScopeInsuranceMediaAccountRealTimeDi-history
+    config:
+      email: liangjj@gzjunbo.net
+    nodes:
+      - name: ScopeInsuranceMediaAccountRealTimeDi
+        job:
+          name: ScopeInsuranceMediaAccountRealTimeDi
+        app:
+          name: ScopeInsuranceMediaAccountRealTimeDi
+          param: --start-time last3 --end-time last1
+
+  - name: insurance-order-info-ETL-now
+    driver:
+      memory: 8G
+    executor:
+      memory: 12G
+      executors: 6
+      cores: 6
+    config:
+      retry: 3
+    app:
+      deploy-mode: client
+    nodes:
+      - name: ScopeInsuranceOrderInfo
+        job:
+          name: 保险订单实时
+        app:
+          name: ScopeInsuranceOrderInfo
+          param: --start-time now --end-time now
+
+      - name: ScopeTkInsuranceOrder
+        depends-on:
+          - ScopeInsuranceOrderInfo
+        job:
+          name: 保险订单实时
+        app:
+          name: ScopeTkInsuranceOrder
+          param: --start-time now --end-time now
+
+  - name: ScopeFinanceIncomeForecast
+    config:
+      retry: 0
+    app:
+      deploy-mode: client
+    nodes:
+      - name: ScopeFinanceIncomeForecast
+        job:
+          name: 保险预估
+        app:
+          name: ScopeFinanceIncomeForecast
+
+
+  - name: aliyun-oss-to-idc
+    config:
+      retry: 2
+    app:
+      deploy-mode: client
+    nodes:
+      - name: AliyunOssDataToIdc
+        job:
+          name: 阿里云Oss的数据同步到idc的hive和TiDB,并同步北极星
+        app:
+          name: AliyunOssDataToIdc
+          param: --start-time now --end-time now
+
+  - name: SyncAdsFinanceMcnReportDi
+    config:
+      retry: 0
+    app:
+      deploy-mode: client
+    nodes:
+      - name: SyncAdsFinanceMcnReportDi
+        job:
+          name: SyncAdsFinanceMcnReportDi
+        app:
+          name: SyncAdsFinanceMcnReportDi
+          param: --start-time last0 --end-time last0
+        driver:
+          # driver内存占用。未配置时，使用默认值1G
+          memory: 1G
+        # 配置全局yarn-spark执行器参数 未配置时，使用默认值 1 5 1
+        executor:
+          memory: 1G
+          executors: 1
+          cores: 1
+
+  - name: SyncAdsFinanceMediaAccountReportDi
+    config:
+      retry: 0
+    app:
+      deploy-mode: client
+    nodes:
+      - name: SyncAdsFinanceMediaAccountReportDi
+        job:
+          name: SyncAdsFinanceMediaAccountReportDi
+        app:
+          name: SyncAdsFinanceMediaAccountReportDi
+          param: --start-time last30 --end-time last1
+        driver:
+          # driver内存占用。未配置时，使用默认值1G
+          memory: 1G
+        # 配置全局yarn-spark执行器参数 未配置时，使用默认值 1 5 1
+        executor:
+          memory: 1G
+          executors: 1
+          cores: 1
+
+  - name: SyncAdsFinancePlanReportDi
+    config:
+      retry: 0
+    app:
+      deploy-mode: client
+    nodes:
+      - name: SyncAdsFinancePlanReportDi
+        job:
+          name: SyncAdsFinancePlanReportDi
+        app:
+          name: SyncAdsFinancePlanReportDi
+          param: --start-time last0 --end-time last0
+        driver:
+          # driver内存占用。未配置时，使用默认值1G
+          memory: 1G
+        # 配置全局yarn-spark执行器参数 未配置时，使用默认值 1 5 1
+        executor:
+          memory: 1G
+          executors: 1
+          cores: 1
+
+  - name: SyncAdsPubInsAccountRealTimeReportDi
+    config:
+      retry: 0
+    app:
+      deploy-mode: client
+    nodes:
+      - name: SyncAdsPubInsAccountRealTimeReportDi
+        job:
+          name: SyncAdsPubInsAccountRealTimeReportDi
+        app:
+          name: SyncAdsPubInsAccountRealTimeReportDi
+          param: --start-time last0 --end-time last0
+        driver:
+          # driver内存占用。未配置时，使用默认值1G
+          memory: 1G
+        # 配置全局yarn-spark执行器参数 未配置时，使用默认值 1 5 1
+        executor:
+          memory: 1G
+          executors: 1
+          cores: 1
+      - name: FeishuPremiumAlert
+        depends-on:
+          - SyncAdsPubInsAccountRealTimeReportDi
+        job:
+          name: FeishuPremiumAlert
+        app:
+          name: FeishuPremiumAlert
+          param: --start-time last0 --end-time last0
+        driver:
+          # driver内存占用。未配置时，使用默认值1G
+          memory: 1G
+        # 配置全局yarn-spark执行器参数 未配置时，使用默认值 1 5 1
+        executor:
+          memory: 1G
+          executors: 1
+          cores: 1
+
+  - name: out-call-ai-mode-statistics
+    config:
+      retry: 2
+    app:
+      deploy-mode: client
+    nodes:
+      - name: ScopeOutCallAiModeTrainData
+        job:
+          name: 外呼ai训练数据
+        app:
+          name: ScopeOutCallAiModeTrainData
+          param: --start-time last5 --end-time now
+
+      - name: ScopeOutCallAiModeStatistics
+        job:
+          name: 外呼ai数据统计
+        app:
+          name: ScopeOutCallAiModeStatistics
+          param: --start-time last5 --end-time now
+
+  - name: SyncOdsMarketPartnerEventInfCleanDiToIdc
+    config:
+      retry: 0
+    app:
+      deploy-mode: client
+    nodes:
+      - name: SyncOdsMarketPartnerEventInfCleanDiToIdc
+        job:
+          name: 电商客户接口回传数据
+        app:
+          name: SyncOdsMarketPartnerEventInfCleanDiToIdc
+          param: --start-time last1 --end-time last1
+          author: lih
+
+  - name: SyncDwdMediaApiGdtEventDi
+    config:
+      retry: 0
+    app:
+      deploy-mode: client
+    nodes:
+      - name: SyncDwdMediaApiGdtEventDi
+        job:
+          name: 媒体
+        app:
+          name: SyncDwdMediaApiGdtEventDi
+          param: --start-time now --end-time now
+          author: lih
+
+  - name: AdsBiInsOutCallReportDi
+    config:
+      retry: 0
+    app:
+      deploy-mode: client
+    nodes:
+      - name: AdsBiInsOutCallReportDi
+        job:
+          name: 外呼看板
+        app:
+          name: AdsBiInsOutCallReportDi
+          param: --start-time last3 --end-time now
+          author: lih
+
+  - name: AdsBiInsOutCallReportDetailDi
+    config:
+      retry: 0
+    app:
+      deploy-mode: client
+    nodes:
+      - name: AdsBiInsOutCallReportDetailDi
+        job:
+          name: 外呼看板明细
+        app:
+          name: AdsBiInsOutCallReportDetailDi
+          param: --start-time last3 --end-time now
+          author: lih
+
+  - name: AdsBiInsDeductMonitoring
+    driver:
+      memory: 8G
+    executor:
+      memory: 16G
+      executors: 4
+      cores: 4
+    config:
+      retry: 3
+    app:
+      deploy-mode: client
+    nodes:
+      - name: AdsBiInsDeductMonitoring
+        job:
+          name: 保险扣费监控
+        app:
+          name: AdsBiInsDeductMonitoring
+          param: --start-time 2025-01-01 --end-time now
+          author: lih

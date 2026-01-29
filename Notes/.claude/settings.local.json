@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test -d \"D:\\\\Notes\\\\visualizer_GUI\\\\lib\")",
+      "Bash(python:*)",
+      "Bash(powershell:*)"
+    ]
+  }
+}

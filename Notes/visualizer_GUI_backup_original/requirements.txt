@@ -1,0 +1,5 @@
+dash==2.16.1
+plotly==5.18.0
+pymysql==1.1.0
+dash-cytoscape==0.3.0
+pandas>=2.2.0

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(timeout:*)",
+      "Bash(del:*)",
+      "Bash(dir:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(copy:*)"
+    ]
+  }
+}

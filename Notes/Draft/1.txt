@@ -1,0 +1,10 @@
+ ALTER TABLE finebi_report.ads_bi_ins_landing_page_di
+    ADD COLUMN( `short_ins_hijack_popup_uv` bigint  COMMENT '短险页-返回劫持弹窗uv',
+                 `short_ins_hijack_close_uv` bigint  COMMENT '短险页-返回劫持关闭uv',
+                 `short_ins_hijack_jump_uv` bigint  COMMENT '短险页-返回劫持跳转uv',
+                 `upgrade_hijack_popup_uv` bigint  COMMENT '升级页-返回劫持弹窗uv',
+                 `upgrade_hijack_close_uv` bigint  COMMENT '升级页-返回劫持关闭uv',
+                 `upgrade_hijack_jump_uv` bigint  COMMENT '升级页-返回劫持跳转uv',
+                 `success_hijack_popup_uv` bigint  COMMENT '成功页-返回劫持弹窗uv',
+                 `success_hijack_close_uv` bigint  COMMENT '成功页-返回劫持关闭uv',
+                 `success_hijack_jump_uv` bigint  COMMENT '成功页-返回劫持跳转uv')

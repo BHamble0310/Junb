@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cytoscape 测试</title>
+    <script src="https://unpkg.com/cytoscape@3.23.0/dist/cytoscape.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        #cy {
+            width: 100%;
+            height: 600px;
+            border: 2px solid #14B8A6;
+            border-radius: 8px;
+            background-color: #FFFFFF;
+        }
+        h1 {
+            color: #14B8A6;
+        }
+        .info {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #F0FDFA;
+            border-left: 4px solid #14B8A6;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Cytoscape.js 渲染测试</h1>
+    <div class="info">
+        <strong>测试目的：</strong>验证Cytoscape.js是否能在浏览器中正常渲染图表
+    </div>
+    <div id="cy"></div>
+
+    <script>
+        // 创建测试数据
+        var elements = [
+            // 节点
+            { data: { id: 'table_a', label: 'table_a' } },
+            { data: { id: 'table_b', label: 'table_b' } },
+            { data: { id: 'table_c', label: 'table_c' } },
+            { data: { id: 'table_d', label: 'table_d' } },
+
+            // 边
+            { data: { id: 'ab', source: 'table_a', target: 'table_b' } },
+            { data: { id: 'bc', source: 'table_b', target: 'table_c' } },
+            { data: { id: 'bd', source: 'table_b', target: 'table_d' } }
+        ];
+
+        // 创建Cytoscape实例
+        var cy = cytoscape({
+            container: document.getElementById('cy'),
+
+            elements: elements,
+
+            style: [
+                {
+                    selector: 'node',
+                    style: {
+                        'content': 'data(label)',
+                        'text-valign': 'center',
+                        'text-halign': 'center',
+                        'background-color': '#10B981',
+                        'border-width': 3,
+                        'border-color': '#E5E7EB',
+                        'width': 80,
+                        'height': 40,
+                        'shape': 'roundrectangle',
+                        'font-size': '14px',
+                        'font-weight': '600',
+                        'color': '#FFFFFF'
+                    }
+                },
+                {
+                    selector: 'edge',
+                    style: {
+                        'width': 3,
+                        'line-color': '#9CA3AF',
+                        'target-arrow-color': '#9CA3AF',
+                        'target-arrow-shape': 'triangle',
+                        'curve-style': 'bezier',
+                        'arrow-scale': 1.5
+                    }
+                }
+            ],
+
+            layout: {
+                name: 'cose',
+                animate: true,
+                animationDuration: 500,
+                fit: true,
+                padding: 30
+            }
+        });
+
+        console.log('Cytoscape initialized with', cy.nodes().length, 'nodes and', cy.edges().length, 'edges');
+
+        // 添加点击事件
+        cy.on('tap', 'node', function(evt){
+            var node = evt.target;
+            alert('点击了节点: ' + node.data('label'));
+        });
+    </script>
+</body>
+</html>

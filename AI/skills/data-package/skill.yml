@@ -1,0 +1,35 @@
+name: data-package
+description: MCN数据开发打包助手 - 自动化Job注册、YAML配置、打包和Git集成
+version: 1.0.0
+author: Claude Code
+
+# 触发词配置
+triggers:
+  keywords:
+    - "帮我测试"
+    - "测试一下"
+    - "打包"
+    - "打测试包"
+    - "打生产包"
+    - "部署"
+    - "部署到azkaban"
+    - "部署到Azkaban"
+    - "添加到azkaban"
+    - "添加到Azkaban"
+    - "配置azkaban"
+    - "配置Azkaban"
+
+# Skill能力描述
+capabilities:
+  - 自动识别新开发的Spark Job
+  - 检查并注册Job到入口类DwAnalyticsApp.scala
+  - 生成测试和生产环境的Azkaban YAML配置
+  - 执行Gradle打包（测试包和生产包）
+  - 错误处理和自动回滚
+  - Git集成（拉取upstream、创建commit、推送）
+
+# 适用场景
+use_cases:
+  - MCN项目需求开发完成后的打包部署
+  - Spark Job的Azkaban工作流配置
+  - 测试环境和生产环境的部署包生成

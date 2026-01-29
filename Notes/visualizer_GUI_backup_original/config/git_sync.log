@@ -1,0 +1,70 @@
+2025-09-28 10:44:49,899 - INFO - 成功从 config 文件夹读取密钥：d:\Notes\visualizer_GUI\config\secret.key
+2025-09-28 10:44:49,902 - INFO - 定时任务已启动，将在每天北京时间03:00自动同步仓库
+2025-09-28 10:44:49,902 - INFO - 当前时间: 2025-09-28 10:44:49
+2025-09-28 10:44:49,902 - INFO - 按Ctrl+C停止程序...
+2025-09-28 10:44:49,903 - INFO - 首次运行，立即执行同步...
+2025-09-28 10:44:49,903 - INFO - ===== 开始批量同步所有仓库 =====
+2025-09-28 10:44:49,903 - INFO - 开始同步仓库：https://git.gzjunbo.net/junbo/dw-scope-salecard.git（分支：develop-spark3，本地路径：d:\Notes\visualizer_GUI\./my_local_repo1）
+2025-09-28 10:44:49,903 - INFO - 本地路径不存在，开始克隆仓库到 d:\Notes\visualizer_GUI\./my_local_repo1...
+2025-09-28 10:44:53,930 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-scope-salecard.git 克隆成功：
+2025-09-28 10:44:53,930 - INFO - ===== 所有仓库同步结束 =====
+2025-09-28 10:45:35,926 - INFO - 
+程序已手动停止
+2025-09-28 10:45:37,886 - INFO - 成功从 config 文件夹读取密钥：d:\Notes\visualizer_GUI\config\secret.key
+2025-09-28 10:45:37,890 - INFO - 定时任务已启动，将在每天北京时间03:00自动同步仓库
+2025-09-28 10:45:37,890 - INFO - 当前时间: 2025-09-28 10:45:37
+2025-09-28 10:45:37,890 - INFO - 按Ctrl+C停止程序...
+2025-09-28 10:45:37,890 - INFO - 首次运行，立即执行同步...
+2025-09-28 10:45:37,890 - INFO - ===== 开始批量同步所有仓库 =====
+2025-09-28 10:45:37,891 - INFO - 开始同步仓库：https://git.gzjunbo.net/junbo/dw-scope-salecard.git（分支：develop-spark3，本地路径：d:\Notes\visualizer_GUI\./my_local_repo）
+2025-09-28 10:45:37,891 - INFO - 本地路径不存在，开始克隆仓库到 d:\Notes\visualizer_GUI\./my_local_repo...
+2025-09-28 10:45:41,873 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-scope-salecard.git 克隆成功：
+2025-09-28 10:45:41,873 - INFO - ===== 所有仓库同步结束 =====
+2025-09-28 10:45:45,397 - INFO - 
+程序已手动停止
+2025-09-28 10:45:47,362 - INFO - 成功从 config 文件夹读取密钥：d:\Notes\visualizer_GUI\config\secret.key
+2025-09-28 10:45:47,365 - INFO - 定时任务已启动，将在每天北京时间03:00自动同步仓库
+2025-09-28 10:45:47,365 - INFO - 当前时间: 2025-09-28 10:45:47
+2025-09-28 10:45:47,365 - INFO - 按Ctrl+C停止程序...
+2025-09-28 10:45:47,365 - INFO - 首次运行，立即执行同步...
+2025-09-28 10:45:47,366 - INFO - ===== 开始批量同步所有仓库 =====
+2025-09-28 10:45:47,366 - INFO - 开始同步仓库：https://git.gzjunbo.net/junbo/dw-scope-salecard.git（分支：develop-spark3，本地路径：d:\Notes\visualizer_GUI\./my_local_repo）
+2025-09-28 10:45:47,426 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-scope-salecard.git 远程地址已更新
+2025-09-28 10:45:48,796 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-scope-salecard.git 拉取成功：Already up to date.
+2025-09-28 10:45:48,797 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-scope-salecard.git 同步结束
+2025-09-28 10:45:48,797 - INFO - ===== 所有仓库同步结束 =====
+2025-09-28 10:48:15,147 - INFO - 
+程序已手动停止
+2025-09-28 10:51:49,320 - INFO - 成功从 config 文件夹读取密钥：d:\Notes\visualizer_GUI\config\secret.key
+2025-09-28 10:51:49,324 - INFO - 定时任务已启动，将在每天北京时间03:00自动同步仓库
+2025-09-28 10:51:49,324 - INFO - 当前时间: 2025-09-28 10:51:49
+2025-09-28 10:51:49,324 - INFO - 按Ctrl+C停止程序...
+2025-09-28 10:51:49,324 - INFO - 首次运行，立即执行同步...
+2025-09-28 10:51:49,325 - INFO - ===== 开始批量同步所有仓库 =====
+2025-09-28 10:51:49,325 - INFO - 基础文件夹不存在，已自动创建：d:\Notes\visualizer_GUI\./my_local_repo
+2025-09-28 10:51:49,325 - INFO - 开始同步仓库：https://git.gzjunbo.net/junbo/dw-scope-salecard.git
+2025-09-28 10:51:49,326 - INFO - 配置：分支=develop-spark3，基础路径=d:\Notes\visualizer_GUI\./my_local_repo，专属文件夹=dw-scope-salecard，最终路径=d:\Notes\visualizer_GUI\./my_local_repo\dw-scope-salecard
+2025-09-28 10:51:49,326 - INFO - 仓库专属文件夹不存在，开始克隆到 d:\Notes\visualizer_GUI\./my_local_repo\dw-scope-salecard...
+2025-09-28 10:51:53,534 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-scope-salecard.git 克隆成功：
+2025-09-28 10:51:53,534 - INFO - ===== 所有仓库同步结束 =====
+2025-09-28 10:53:43,506 - INFO - 
+程序已手动停止
+2025-09-28 10:53:45,145 - INFO - 成功从 config 文件夹读取密钥：d:\Notes\visualizer_GUI\config\secret.key
+2025-09-28 10:53:45,148 - INFO - 定时任务已启动，将在每天北京时间03:00自动同步仓库
+2025-09-28 10:53:45,148 - INFO - 当前时间: 2025-09-28 10:53:45
+2025-09-28 10:53:45,148 - INFO - 按Ctrl+C停止程序...
+2025-09-28 10:53:45,148 - INFO - 首次运行，立即执行同步...
+2025-09-28 10:53:45,149 - INFO - ===== 开始批量同步所有仓库 =====
+2025-09-28 10:53:45,149 - INFO - 开始同步仓库：https://git.gzjunbo.net/junbo/dw-scope-salecard.git
+2025-09-28 10:53:45,149 - INFO - 配置：分支=develop-spark3，基础路径=d:\Notes\visualizer_GUI\./my_local_repo，专属文件夹=dw-scope-salecard，最终路径=d:\Notes\visualizer_GUI\./my_local_repo\dw-scope-salecard
+2025-09-28 10:53:45,207 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-scope-salecard.git 远程地址已更新
+2025-09-28 10:53:46,559 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-scope-salecard.git 拉取成功：Already up to date.
+2025-09-28 10:53:46,560 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-scope-salecard.git 同步结束
+
+2025-09-28 10:53:46,560 - INFO - 开始同步仓库：https://git.gzjunbo.net/junbo/dw-analytics-framework.git
+2025-09-28 10:53:46,560 - INFO - 配置：分支=develop-spark3，基础路径=d:\Notes\visualizer_GUI\./my_local_repo，专属文件夹=dw-analytics-framework，最终路径=d:\Notes\visualizer_GUI\./my_local_repo\dw-analytics-framework
+2025-09-28 10:53:46,561 - INFO - 仓库专属文件夹不存在，开始克隆到 d:\Notes\visualizer_GUI\./my_local_repo\dw-analytics-framework...
+2025-09-28 10:53:51,135 - INFO - 仓库 https://git.gzjunbo.net/junbo/dw-analytics-framework.git 克隆成功：
+2025-09-28 10:53:51,135 - INFO - ===== 所有仓库同步结束 =====
+2025-09-28 11:01:55,866 - INFO - 
+程序已手动停止

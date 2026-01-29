@@ -1,0 +1,763 @@
+2026-01-19 13:38:41 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 13:38:41 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 13:38:41 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 13:38:45 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+2026-01-19 13:38:45 - src.core.cache - INFO - TTL Cache initialized with 1800s TTL
+2026-01-19 13:38:45 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+2026-01-19 13:38:45 - src.git_sync.credential_manager - WARNING - Encryption key not found: config/secret.key
+2026-01-19 13:38:45 - src.scheduler.pipeline - INFO - Pipeline scheduler initialized
+2026-01-19 13:38:45 - src.scheduler.pipeline - INFO - Pipeline scheduled to run daily at 03:00
+2026-01-19 13:38:45 - src.scheduler.pipeline - INFO - Running pipeline immediately on startup
+2026-01-19 13:38:45 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 13:38:45 - src.scheduler.pipeline - INFO - Starting full pipeline execution
+2026-01-19 13:38:45 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 13:38:45 - src.scheduler.pipeline - INFO - Starting Git synchronization
+2026-01-19 13:38:45 - src.git_sync.sync_manager - INFO - Syncing repository: dw-analytics-framework
+2026-01-19 13:38:45 - src.git_sync.sync_manager - INFO - Cloning repository: https://git.gzjunbo.net/junbo/dw-analytics-framework.git -> ./my_local_repo\dw-analytics-framework
+2026-01-19 13:38:45 - src.web.callbacks.query - INFO - Query callbacks initialized
+2026-01-19 13:38:45 - src.web.callbacks.interaction - INFO - Interaction callbacks initialized
+2026-01-19 13:38:45 - src.web.app - INFO - Dash application created
+2026-01-19 13:38:45 - src.web.app - INFO - Starting web application on port 8051
+2026-01-19 13:38:45 - dash.dash - INFO - Dash is running on http://0.0.0.0:8051/
+
+2026-01-19 13:38:45 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8051
+ * Running on http://192.168.131.17:8051
+2026-01-19 13:38:45 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-19 13:38:51 - src.git_sync.sync_manager - INFO - Repository cloned: ./my_local_repo\dw-analytics-framework
+2026-01-19 13:38:51 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-salecard
+2026-01-19 13:38:51 - src.git_sync.sync_manager - INFO - Cloning repository: https://git.gzjunbo.net/junbo/dw-scope-salecard.git -> ./my_local_repo\dw-scope-salecard
+2026-01-19 13:38:59 - src.git_sync.sync_manager - INFO - Repository cloned: ./my_local_repo\dw-scope-salecard
+2026-01-19 13:38:59 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-mcn
+2026-01-19 13:38:59 - src.git_sync.sync_manager - INFO - Cloning repository: https://git.gzjunbo.net/junbo/dw-scope-mcn.git -> ./my_local_repo\dw-scope-mcn
+2026-01-19 13:39:04 - src.git_sync.sync_manager - INFO - Repository cloned: ./my_local_repo\dw-scope-mcn
+2026-01-19 13:39:04 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-finance
+2026-01-19 13:39:04 - src.git_sync.sync_manager - INFO - Cloning repository: https://git.gzjunbo.net/junbo/dw-scope-finance.git -> ./my_local_repo\dw-scope-finance
+2026-01-19 13:39:06 - src.git_sync.sync_manager - INFO - Repository cloned: ./my_local_repo\dw-scope-finance
+2026-01-19 13:39:06 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-landingpage
+2026-01-19 13:39:06 - src.git_sync.sync_manager - INFO - Cloning repository: https://git.gzjunbo.net/junbo/dw-scope-landingpage.git -> ./my_local_repo\dw-scope-landingpage
+2026-01-19 13:39:09 - src.git_sync.sync_manager - INFO - Repository cloned: ./my_local_repo\dw-scope-landingpage
+2026-01-19 13:39:09 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-media
+2026-01-19 13:39:09 - src.git_sync.sync_manager - INFO - Cloning repository: https://git.gzjunbo.net/junbo/dw-scope-media.git -> ./my_local_repo\dw-scope-media
+2026-01-19 13:39:14 - src.git_sync.sync_manager - INFO - Repository cloned: ./my_local_repo\dw-scope-media
+2026-01-19 13:39:14 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-newenegry
+2026-01-19 13:39:14 - src.git_sync.sync_manager - INFO - Cloning repository: https://git.gzjunbo.net/junbo/dw-scope-newenegry.git -> ./my_local_repo\dw-scope-newenegry
+2026-01-19 13:39:21 - src.git_sync.sync_manager - INFO - Repository cloned: ./my_local_repo\dw-scope-newenegry
+2026-01-19 13:39:21 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-useroperation
+2026-01-19 13:39:21 - src.git_sync.sync_manager - INFO - Cloning repository: https://git.gzjunbo.net/junbo/dw-scope-useroperation.git -> ./my_local_repo\dw-scope-useroperation
+2026-01-19 13:39:23 - src.git_sync.sync_manager - INFO - Repository cloned: ./my_local_repo\dw-scope-useroperation
+2026-01-19 13:39:23 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-data-warehouse
+2026-01-19 13:39:23 - src.git_sync.sync_manager - INFO - Cloning repository: https://git.gzjunbo.net/junbo/dw-scope-data-warehouse.git -> ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 13:39:26 - src.git_sync.sync_manager - INFO - Repository cloned: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 13:39:26 - src.git_sync.sync_manager - INFO - Sync completed: 9/9 repositories successful
+2026-01-19 13:39:26 - src.scheduler.pipeline - INFO - Git sync completed: 9/9 successful
+2026-01-19 13:39:26 - src.scheduler.pipeline - INFO - Starting Service-DAO extraction
+2026-01-19 13:39:26 - src.extractors.service_dao_extractor - INFO - Extracting Service-DAO information from ./my_local_repo/dw-analytics-framework
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - INFO - Found 1871 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-service
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - INFO - Extracted 1762 Service definitions
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - INFO - Found 1779 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-dao
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - INFO - Extracted 1741 DAO definitions
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: AbTestInfoService -> ToAbTestInfo
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: CityLevelService -> ToCityLevel
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberAntiJoinService -> TdGoodNumberAntiJoin
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidCostService -> TdGoodNumberCombinePidCost
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidInfoService -> ToGoodNumberCombinePidInfo
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCommissionService -> TdGoodNumberCommission
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCpaCostService -> ToGoodNumberCpaCost
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderCostService -> TdGoodNumberOrderCost
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderService -> ToGoodNumberOrder
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberPidInfoService -> ToGoodNumberPidInfo
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberProductService -> ToGoodNumberProduct
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueNewService -> TdGoodNumberRevenueNew
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueService -> ToGoodNumberRevenue
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberSettlementFeeService -> ToGoodNumberSettlementFee
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberUpperService -> ToGoodNumberUpper
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: MonitorTemplateService -> ToMonitorTemplate
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountCityService -> TdGoodNumberCountCity
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountOperatorService -> TdGoodNumberCountOperator
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberPoolService -> ToGoodNumberPool
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberUserInfoService -> ToGoodNumberUserInfo
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdLandingPhoneNotOrderDiService -> TdLandingPhoneNotOrderDiDAO
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TmLandingMapDiService -> TmLandingMapDiDAO
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubChannelConsumeDiService -> SubChannelConsumeDiDAO
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubStatCostService -> SubStatCostDAO
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TouTiaoBeaconAPIService -> TouTiaoBeaconAPIDAO
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTOperationalIndicatorsMonitorService -> TTOperationalIndicatorsMonitorDAO
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTWeekDivideService -> TTWeekDivideDaoDi
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdAppCostAnalyseDiService -> TdAppCostResultAnalyseDiDao
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToSalecardCallOutDIService -> ToSalecardCallOutDIDAO
+2026-01-19 13:39:27 - src.extractors.service_dao_extractor - INFO - Merged 1733 Service-DAO mappings
+2026-01-19 13:39:28 - src.core.database - INFO - Table truncated: service_info
+2026-01-19 13:39:28 - src.core.database - INFO - Table truncated: dao_info
+2026-01-19 13:39:29 - src.core.database - INFO - Table truncated: service_dao_info
+2026-01-19 13:39:30 - src.scheduler.pipeline - INFO - Inserted 1762 service records
+2026-01-19 13:39:32 - src.scheduler.pipeline - INFO - Inserted 1741 DAO records
+2026-01-19 13:39:33 - src.scheduler.pipeline - INFO - Inserted 1733 service-DAO mapping records
+2026-01-19 13:39:33 - src.scheduler.pipeline - INFO - Service-DAO extraction completed successfully
+2026-01-19 13:39:33 - src.scheduler.pipeline - INFO - Starting lineage extraction
+2026-01-19 13:39:33 - src.scheduler.pipeline - INFO - Initializing Service cache from database
+2026-01-19 13:39:33 - src.extractors.lineage_extractor - INFO - Service cache initialized: 1655 mappings loaded
+2026-01-19 13:39:33 - src.extractors.lineage_extractor - INFO - Extracting lineage from 7 repositories
+2026-01-19 13:39:33 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-salecard
+2026-01-19 13:39:36 - src.extractors.lineage_extractor - INFO - Extracted 1552 lineage relationships from dw-scope-salecard
+2026-01-19 13:39:36 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-landingpage
+2026-01-19 13:39:37 - src.extractors.lineage_extractor - INFO - Extracted 364 lineage relationships from dw-scope-landingpage
+2026-01-19 13:39:37 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-media
+2026-01-19 13:39:37 - src.extractors.lineage_extractor - INFO - Extracted 494 lineage relationships from dw-scope-media
+2026-01-19 13:39:37 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-finance
+2026-01-19 13:39:38 - src.extractors.lineage_extractor - INFO - Extracted 497 lineage relationships from dw-scope-finance
+2026-01-19 13:39:38 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-useroperation
+2026-01-19 13:39:38 - src.extractors.lineage_extractor - INFO - Extracted 72 lineage relationships from dw-scope-useroperation
+2026-01-19 13:39:38 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-newenegry
+2026-01-19 13:39:41 - src.extractors.lineage_extractor - INFO - Extracted 1463 lineage relationships from dw-scope-newenegry
+2026-01-19 13:39:41 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-data-warehouse
+2026-01-19 13:39:42 - src.extractors.lineage_extractor - INFO - Extracted 257 lineage relationships from dw-scope-data-warehouse
+2026-01-19 13:39:42 - src.extractors.lineage_extractor - INFO - Total lineage relationships: 4699 (4696 unique)
+2026-01-19 13:39:42 - src.extractors.lineage_extractor - INFO - Deduplicated to 3421 unique lineage relationships
+2026-01-19 13:39:42 - src.core.database - INFO - Table truncated: table_lineage_scala
+2026-01-19 13:39:45 - src.scheduler.pipeline - INFO - Inserted 3421 lineage records
+2026-01-19 13:39:45 - src.scheduler.pipeline - INFO - Lineage extraction completed successfully
+2026-01-19 13:39:45 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 13:39:45 - src.scheduler.pipeline - INFO - Full pipeline completed successfully in 59.73s
+2026-01-19 13:39:45 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 13:41:13 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:41:13] "GET / HTTP/1.1" 200 -
+2026-01-19 13:41:34 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:41:34] "GET /_dash-layout HTTP/1.1" 200 -
+2026-01-19 13:41:34 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:41:34] "GET /_dash-dependencies HTTP/1.1" 200 -
+2026-01-19 13:41:35 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:41:35] "GET /_favicon.ico?v=3.2.0 HTTP/1.1" 200 -
+2026-01-19 13:41:35 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:41:35] "[36mGET /_dash-component-suites/dash/dcc/async-slider.js HTTP/1.1[0m" 304 -
+2026-01-19 13:41:35 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:41:35] "[36mGET /_dash-component-suites/dash/dcc/async-dropdown.js HTTP/1.1[0m" 304 -
+2026-01-19 13:41:49 - src.web.callbacks.query - INFO - Cache miss for lineage:upstream:TM_INSURE_TAIKANG_FUNNEL_NEW:5, fetched 22 relationships
+2026-01-19 13:41:51 - src.web.callbacks.query - INFO - Preloaded details for 11 tables
+2026-01-19 13:41:51 - src.web.components.graph - INFO - Built graph with 12 nodes and 22 edges
+2026-01-19 13:41:51 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:41:51] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-01-19 13:41:55 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:41:55] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-01-19 13:48:42 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:48:42] "GET / HTTP/1.1" 200 -
+2026-01-19 13:48:54 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:48:54] "GET / HTTP/1.1" 200 -
+2026-01-19 13:49:03 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:03] "GET /_dash-layout HTTP/1.1" 200 -
+2026-01-19 13:49:03 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:03] "GET /_dash-dependencies HTTP/1.1" 200 -
+2026-01-19 13:49:03 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:03] "GET /_favicon.ico?v=3.2.0 HTTP/1.1" 200 -
+2026-01-19 13:49:03 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:03] "[36mGET /_dash-component-suites/dash/dcc/async-slider.js HTTP/1.1[0m" 304 -
+2026-01-19 13:49:03 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:03] "[36mGET /_dash-component-suites/dash/dcc/async-dropdown.js HTTP/1.1[0m" 304 -
+2026-01-19 13:49:16 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 13:49:16 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 13:49:16 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 13:49:16 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 13:49:20 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+2026-01-19 13:49:20 - src.core.cache - INFO - TTL Cache initialized with 1800s TTL
+2026-01-19 13:49:20 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+2026-01-19 13:49:20 - src.git_sync.credential_manager - WARNING - Encryption key not found: config/secret.key
+2026-01-19 13:49:20 - src.scheduler.pipeline - INFO - Pipeline scheduler initialized
+2026-01-19 13:49:20 - src.scheduler.pipeline - INFO - Pipeline scheduled to run daily at 03:00
+2026-01-19 13:49:20 - src.scheduler.pipeline - INFO - Running pipeline immediately on startup
+2026-01-19 13:49:20 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 13:49:20 - src.scheduler.pipeline - INFO - Starting full pipeline execution
+2026-01-19 13:49:20 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 13:49:20 - src.scheduler.pipeline - INFO - Starting Git synchronization
+2026-01-19 13:49:20 - src.git_sync.sync_manager - INFO - Syncing repository: dw-analytics-framework
+2026-01-19 13:49:20 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-analytics-framework
+2026-01-19 13:49:20 - src.web.callbacks.query - INFO - Query callbacks initialized
+2026-01-19 13:49:20 - src.web.callbacks.interaction - INFO - Interaction callbacks initialized
+2026-01-19 13:49:20 - src.web.app - INFO - Dash application created
+2026-01-19 13:49:20 - src.web.app - INFO - Starting web application on port 8051
+2026-01-19 13:49:20 - dash.dash - INFO - Dash is running on http://0.0.0.0:8051/
+
+2026-01-19 13:49:20 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8051
+ * Running on http://192.168.131.17:8051
+2026-01-19 13:49:20 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-19 13:49:21 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:21] "GET / HTTP/1.1" 200 -
+2026-01-19 13:49:21 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-analytics-framework
+2026-01-19 13:49:21 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-salecard
+2026-01-19 13:49:21 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-salecard
+2026-01-19 13:49:23 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-salecard
+2026-01-19 13:49:23 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-mcn
+2026-01-19 13:49:23 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-mcn
+2026-01-19 13:49:25 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-mcn
+2026-01-19 13:49:25 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-finance
+2026-01-19 13:49:25 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-finance
+2026-01-19 13:49:26 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-finance
+2026-01-19 13:49:26 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-landingpage
+2026-01-19 13:49:26 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-landingpage
+2026-01-19 13:49:28 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-landingpage
+2026-01-19 13:49:28 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-media
+2026-01-19 13:49:28 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-media
+2026-01-19 13:49:29 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-media
+2026-01-19 13:49:29 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-newenegry
+2026-01-19 13:49:29 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-newenegry
+2026-01-19 13:49:31 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-newenegry
+2026-01-19 13:49:31 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-useroperation
+2026-01-19 13:49:31 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-useroperation
+2026-01-19 13:49:33 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-useroperation
+2026-01-19 13:49:33 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-data-warehouse
+2026-01-19 13:49:33 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 13:49:34 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 13:49:34 - src.git_sync.sync_manager - INFO - Sync completed: 9/9 repositories successful
+2026-01-19 13:49:34 - src.scheduler.pipeline - INFO - Git sync completed: 9/9 successful
+2026-01-19 13:49:34 - src.scheduler.pipeline - INFO - Starting Service-DAO extraction
+2026-01-19 13:49:34 - src.extractors.service_dao_extractor - INFO - Extracting Service-DAO information from ./my_local_repo/dw-analytics-framework
+2026-01-19 13:49:34 - src.extractors.service_dao_extractor - INFO - Found 1871 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-service
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - INFO - Extracted 1762 Service definitions
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - INFO - Found 1779 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-dao
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - INFO - Extracted 1741 DAO definitions
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: AbTestInfoService -> ToAbTestInfo
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: CityLevelService -> ToCityLevel
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberAntiJoinService -> TdGoodNumberAntiJoin
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidCostService -> TdGoodNumberCombinePidCost
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidInfoService -> ToGoodNumberCombinePidInfo
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCommissionService -> TdGoodNumberCommission
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCpaCostService -> ToGoodNumberCpaCost
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderCostService -> TdGoodNumberOrderCost
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderService -> ToGoodNumberOrder
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberPidInfoService -> ToGoodNumberPidInfo
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberProductService -> ToGoodNumberProduct
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueNewService -> TdGoodNumberRevenueNew
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueService -> ToGoodNumberRevenue
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberSettlementFeeService -> ToGoodNumberSettlementFee
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberUpperService -> ToGoodNumberUpper
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: MonitorTemplateService -> ToMonitorTemplate
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountCityService -> TdGoodNumberCountCity
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountOperatorService -> TdGoodNumberCountOperator
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberPoolService -> ToGoodNumberPool
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberUserInfoService -> ToGoodNumberUserInfo
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdLandingPhoneNotOrderDiService -> TdLandingPhoneNotOrderDiDAO
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TmLandingMapDiService -> TmLandingMapDiDAO
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubChannelConsumeDiService -> SubChannelConsumeDiDAO
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubStatCostService -> SubStatCostDAO
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TouTiaoBeaconAPIService -> TouTiaoBeaconAPIDAO
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTOperationalIndicatorsMonitorService -> TTOperationalIndicatorsMonitorDAO
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTWeekDivideService -> TTWeekDivideDaoDi
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdAppCostAnalyseDiService -> TdAppCostResultAnalyseDiDao
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToSalecardCallOutDIService -> ToSalecardCallOutDIDAO
+2026-01-19 13:49:35 - src.extractors.service_dao_extractor - INFO - Merged 1733 Service-DAO mappings
+2026-01-19 13:49:35 - src.core.database - INFO - Table truncated: service_info
+2026-01-19 13:49:36 - src.core.database - INFO - Table truncated: dao_info
+2026-01-19 13:49:37 - src.core.database - INFO - Table truncated: service_dao_info
+2026-01-19 13:49:38 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:38] "GET /_dash-layout HTTP/1.1" 200 -
+2026-01-19 13:49:38 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:38] "GET /_dash-dependencies HTTP/1.1" 200 -
+2026-01-19 13:49:38 - src.scheduler.pipeline - INFO - Inserted 1762 service records
+2026-01-19 13:49:38 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:38] "GET /_favicon.ico?v=3.2.0 HTTP/1.1" 200 -
+2026-01-19 13:49:38 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:38] "[36mGET /_dash-component-suites/dash/dcc/async-slider.js HTTP/1.1[0m" 304 -
+2026-01-19 13:49:38 - werkzeug - INFO - 127.0.0.1 - - [19/Jan/2026 13:49:38] "[36mGET /_dash-component-suites/dash/dcc/async-dropdown.js HTTP/1.1[0m" 304 -
+2026-01-19 13:49:40 - src.scheduler.pipeline - INFO - Inserted 1741 DAO records
+2026-01-19 13:49:41 - src.scheduler.pipeline - INFO - Inserted 1733 service-DAO mapping records
+2026-01-19 13:49:41 - src.scheduler.pipeline - INFO - Service-DAO extraction completed successfully
+2026-01-19 13:49:41 - src.scheduler.pipeline - INFO - Starting lineage extraction
+2026-01-19 13:49:41 - src.scheduler.pipeline - INFO - Initializing Service cache from database
+2026-01-19 13:49:41 - src.extractors.lineage_extractor - INFO - Service cache initialized: 1655 mappings loaded
+2026-01-19 13:49:41 - src.extractors.lineage_extractor - INFO - Extracting lineage from 7 repositories
+2026-01-19 13:49:41 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-salecard
+2026-01-19 13:49:44 - src.extractors.lineage_extractor - INFO - Extracted 1552 lineage relationships from dw-scope-salecard
+2026-01-19 13:49:44 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-landingpage
+2026-01-19 13:49:45 - src.extractors.lineage_extractor - INFO - Extracted 364 lineage relationships from dw-scope-landingpage
+2026-01-19 13:49:45 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-media
+2026-01-19 13:49:45 - src.extractors.lineage_extractor - INFO - Extracted 494 lineage relationships from dw-scope-media
+2026-01-19 13:49:45 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-finance
+2026-01-19 13:49:46 - src.extractors.lineage_extractor - INFO - Extracted 497 lineage relationships from dw-scope-finance
+2026-01-19 13:49:46 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-useroperation
+2026-01-19 13:49:46 - src.extractors.lineage_extractor - INFO - Extracted 72 lineage relationships from dw-scope-useroperation
+2026-01-19 13:49:46 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-newenegry
+2026-01-19 13:49:49 - src.extractors.lineage_extractor - INFO - Extracted 1463 lineage relationships from dw-scope-newenegry
+2026-01-19 13:49:49 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-data-warehouse
+2026-01-19 13:49:50 - src.extractors.lineage_extractor - INFO - Extracted 257 lineage relationships from dw-scope-data-warehouse
+2026-01-19 13:49:50 - src.extractors.lineage_extractor - INFO - Total lineage relationships: 4699 (4696 unique)
+2026-01-19 13:49:50 - src.extractors.lineage_extractor - INFO - Deduplicated to 3421 unique lineage relationships
+2026-01-19 13:49:50 - src.core.database - INFO - Table truncated: table_lineage_scala
+2026-01-19 13:49:53 - src.scheduler.pipeline - INFO - Inserted 3421 lineage records
+2026-01-19 13:49:53 - src.scheduler.pipeline - INFO - Lineage extraction completed successfully
+2026-01-19 13:49:53 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 13:49:53 - src.scheduler.pipeline - INFO - Full pipeline completed successfully in 32.87s
+2026-01-19 13:49:53 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:25:26 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 14:25:26 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 14:25:26 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 14:25:30 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+2026-01-19 14:25:30 - src.core.cache - INFO - TTL Cache initialized with 1800s TTL
+2026-01-19 14:25:30 - src.git_sync.credential_manager - WARNING - Encryption key not found: config/secret.key
+2026-01-19 14:25:30 - src.scheduler.pipeline - INFO - Pipeline scheduler initialized
+2026-01-19 14:25:30 - src.scheduler.pipeline - INFO - Pipeline scheduled to run daily at 03:00
+2026-01-19 14:25:30 - src.scheduler.pipeline - INFO - Running pipeline immediately on startup
+2026-01-19 14:25:30 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:25:30 - src.scheduler.pipeline - INFO - Starting full pipeline execution
+2026-01-19 14:25:30 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:25:30 - src.scheduler.pipeline - INFO - Starting Git synchronization
+2026-01-19 14:25:30 - src.git_sync.sync_manager - INFO - Syncing repository: dw-analytics-framework
+2026-01-19 14:25:30 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-analytics-framework
+2026-01-19 14:25:30 - src.web.callbacks.query - INFO - Query callbacks initialized
+2026-01-19 14:25:30 - src.web.callbacks.interaction - INFO - Interaction callbacks initialized
+2026-01-19 14:25:30 - src.web.app - INFO - Dash application created
+2026-01-19 14:25:30 - src.web.app - INFO - Starting web application on port 8051
+2026-01-19 14:25:30 - dash.dash - INFO - Dash is running on http://0.0.0.0:8051/
+
+2026-01-19 14:25:30 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8051
+ * Running on http://192.168.131.17:8051
+2026-01-19 14:25:30 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-19 14:25:32 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-analytics-framework
+2026-01-19 14:25:32 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-salecard
+2026-01-19 14:25:32 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-salecard
+2026-01-19 14:25:33 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-salecard
+2026-01-19 14:25:33 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-mcn
+2026-01-19 14:25:33 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-mcn
+2026-01-19 14:25:35 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-mcn
+2026-01-19 14:25:35 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-finance
+2026-01-19 14:25:35 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-finance
+2026-01-19 14:25:38 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-finance
+2026-01-19 14:25:38 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-landingpage
+2026-01-19 14:25:38 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-landingpage
+2026-01-19 14:25:39 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-landingpage
+2026-01-19 14:25:39 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-media
+2026-01-19 14:25:39 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-media
+2026-01-19 14:25:41 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-media
+2026-01-19 14:25:41 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-newenegry
+2026-01-19 14:25:41 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-newenegry
+2026-01-19 14:25:42 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-newenegry
+2026-01-19 14:25:42 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-useroperation
+2026-01-19 14:25:42 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-useroperation
+2026-01-19 14:25:44 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-useroperation
+2026-01-19 14:25:44 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-data-warehouse
+2026-01-19 14:25:44 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 14:25:45 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 14:25:45 - src.git_sync.sync_manager - INFO - Sync completed: 9/9 repositories successful
+2026-01-19 14:25:45 - src.scheduler.pipeline - INFO - Git sync completed: 9/9 successful
+2026-01-19 14:25:45 - src.scheduler.pipeline - INFO - Starting Service-DAO extraction
+2026-01-19 14:25:45 - src.extractors.service_dao_extractor - INFO - Extracting Service-DAO information from ./my_local_repo/dw-analytics-framework
+2026-01-19 14:25:45 - src.extractors.service_dao_extractor - INFO - Found 1871 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-service
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - INFO - Extracted 1762 Service definitions
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - INFO - Found 1779 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-dao
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - INFO - Extracted 1741 DAO definitions
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: AbTestInfoService -> ToAbTestInfo
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: CityLevelService -> ToCityLevel
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberAntiJoinService -> TdGoodNumberAntiJoin
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidCostService -> TdGoodNumberCombinePidCost
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidInfoService -> ToGoodNumberCombinePidInfo
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCommissionService -> TdGoodNumberCommission
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCpaCostService -> ToGoodNumberCpaCost
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderCostService -> TdGoodNumberOrderCost
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderService -> ToGoodNumberOrder
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberPidInfoService -> ToGoodNumberPidInfo
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberProductService -> ToGoodNumberProduct
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueNewService -> TdGoodNumberRevenueNew
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueService -> ToGoodNumberRevenue
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberSettlementFeeService -> ToGoodNumberSettlementFee
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberUpperService -> ToGoodNumberUpper
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: MonitorTemplateService -> ToMonitorTemplate
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountCityService -> TdGoodNumberCountCity
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountOperatorService -> TdGoodNumberCountOperator
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberPoolService -> ToGoodNumberPool
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberUserInfoService -> ToGoodNumberUserInfo
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdLandingPhoneNotOrderDiService -> TdLandingPhoneNotOrderDiDAO
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TmLandingMapDiService -> TmLandingMapDiDAO
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubChannelConsumeDiService -> SubChannelConsumeDiDAO
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubStatCostService -> SubStatCostDAO
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TouTiaoBeaconAPIService -> TouTiaoBeaconAPIDAO
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTOperationalIndicatorsMonitorService -> TTOperationalIndicatorsMonitorDAO
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTWeekDivideService -> TTWeekDivideDaoDi
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdAppCostAnalyseDiService -> TdAppCostResultAnalyseDiDao
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToSalecardCallOutDIService -> ToSalecardCallOutDIDAO
+2026-01-19 14:25:46 - src.extractors.service_dao_extractor - INFO - Merged 1733 Service-DAO mappings
+2026-01-19 14:25:46 - src.core.database - INFO - Table truncated: service_info
+2026-01-19 14:25:47 - src.core.database - INFO - Table truncated: dao_info
+2026-01-19 14:25:47 - src.core.database - INFO - Table truncated: service_dao_info
+2026-01-19 14:25:49 - src.scheduler.pipeline - INFO - Inserted 1762 service records
+2026-01-19 14:25:50 - src.scheduler.pipeline - INFO - Inserted 1741 DAO records
+2026-01-19 14:25:51 - src.scheduler.pipeline - INFO - Inserted 1733 service-DAO mapping records
+2026-01-19 14:25:51 - src.scheduler.pipeline - INFO - Service-DAO extraction completed successfully
+2026-01-19 14:25:51 - src.scheduler.pipeline - INFO - Starting lineage extraction
+2026-01-19 14:25:51 - src.scheduler.pipeline - INFO - Initializing Service cache from database
+2026-01-19 14:25:51 - src.extractors.lineage_extractor - INFO - Service cache initialized: 1655 mappings loaded
+2026-01-19 14:25:51 - src.extractors.lineage_extractor - INFO - Extracting lineage from 7 repositories
+2026-01-19 14:25:51 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-salecard
+2026-01-19 14:25:54 - src.extractors.lineage_extractor - INFO - Extracted 1552 lineage relationships from dw-scope-salecard
+2026-01-19 14:25:54 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-landingpage
+2026-01-19 14:25:55 - src.extractors.lineage_extractor - INFO - Extracted 364 lineage relationships from dw-scope-landingpage
+2026-01-19 14:25:55 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-media
+2026-01-19 14:25:56 - src.extractors.lineage_extractor - INFO - Extracted 494 lineage relationships from dw-scope-media
+2026-01-19 14:25:56 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-finance
+2026-01-19 14:25:56 - src.extractors.lineage_extractor - INFO - Extracted 497 lineage relationships from dw-scope-finance
+2026-01-19 14:25:56 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-useroperation
+2026-01-19 14:25:56 - src.extractors.lineage_extractor - INFO - Extracted 72 lineage relationships from dw-scope-useroperation
+2026-01-19 14:25:56 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-newenegry
+2026-01-19 14:26:00 - src.extractors.lineage_extractor - INFO - Extracted 1463 lineage relationships from dw-scope-newenegry
+2026-01-19 14:26:00 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-data-warehouse
+2026-01-19 14:26:00 - src.extractors.lineage_extractor - INFO - Extracted 257 lineage relationships from dw-scope-data-warehouse
+2026-01-19 14:26:00 - src.extractors.lineage_extractor - INFO - Total lineage relationships: 4699 (4696 unique)
+2026-01-19 14:26:00 - src.extractors.lineage_extractor - INFO - Deduplicated to 3421 unique lineage relationships
+2026-01-19 14:26:01 - src.core.database - INFO - Table truncated: table_lineage_scala
+2026-01-19 14:26:03 - src.scheduler.pipeline - INFO - Inserted 3421 lineage records
+2026-01-19 14:26:03 - src.scheduler.pipeline - INFO - Lineage extraction completed successfully
+2026-01-19 14:26:03 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:26:03 - src.scheduler.pipeline - INFO - Full pipeline completed successfully in 32.78s
+2026-01-19 14:26:03 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:44:52 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 14:44:52 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 14:44:52 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 14:44:56 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+2026-01-19 14:44:56 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+secret.key
+2026-01-19 14:44:56 - src.core.cache - INFO - TTL Cache initialized with 1800s TTL
+2026-01-19 14:44:56 - src.scheduler.pipeline - INFO - Pipeline scheduler initialized
+2026-01-19 14:44:56 - src.scheduler.pipeline - INFO - Pipeline scheduled to run daily at 03:00
+2026-01-19 14:44:56 - src.scheduler.pipeline - INFO - Running pipeline immediately on startup
+2026-01-19 14:44:56 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:44:56 - src.scheduler.pipeline - INFO - Starting full pipeline execution
+2026-01-19 14:44:56 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:44:56 - src.scheduler.pipeline - INFO - Starting Git synchronization
+2026-01-19 14:44:56 - src.git_sync.sync_manager - INFO - Syncing repository: dw-analytics-framework
+2026-01-19 14:44:56 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-analytics-framework
+2026-01-19 14:44:56 - src.web.callbacks.query - INFO - Query callbacks initialized
+2026-01-19 14:44:56 - src.web.callbacks.interaction - INFO - Interaction callbacks initialized
+2026-01-19 14:44:56 - src.web.app - INFO - Dash application created
+2026-01-19 14:44:56 - src.web.app - INFO - Starting web application on port 8051
+2026-01-19 14:44:56 - dash.dash - INFO - Dash is running on http://0.0.0.0:8051/
+
+2026-01-19 14:44:56 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8051
+ * Running on http://192.168.131.17:8051
+2026-01-19 14:44:56 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-19 14:44:58 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-analytics-framework
+2026-01-19 14:44:58 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-salecard
+2026-01-19 14:44:58 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-salecard
+2026-01-19 14:45:00 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-salecard
+2026-01-19 14:45:00 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-mcn
+2026-01-19 14:45:00 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-mcn
+2026-01-19 14:45:01 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-mcn
+2026-01-19 14:45:01 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-finance
+2026-01-19 14:45:01 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-finance
+2026-01-19 14:45:03 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-finance
+2026-01-19 14:45:03 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-landingpage
+2026-01-19 14:45:03 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-landingpage
+2026-01-19 14:45:04 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-landingpage
+2026-01-19 14:45:04 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-media
+2026-01-19 14:45:04 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-media
+2026-01-19 14:45:06 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-media
+2026-01-19 14:45:06 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-newenegry
+2026-01-19 14:45:06 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-newenegry
+2026-01-19 14:45:07 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-newenegry
+2026-01-19 14:45:07 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-useroperation
+2026-01-19 14:45:07 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-useroperation
+2026-01-19 14:45:09 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-useroperation
+2026-01-19 14:45:09 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-data-warehouse
+2026-01-19 14:45:09 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 14:45:11 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 14:45:11 - src.git_sync.sync_manager - INFO - Sync completed: 9/9 repositories successful
+2026-01-19 14:45:11 - src.scheduler.pipeline - INFO - Git sync completed: 9/9 successful
+2026-01-19 14:45:11 - src.scheduler.pipeline - INFO - Starting Service-DAO extraction
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - INFO - Extracting Service-DAO information from ./my_local_repo/dw-analytics-framework
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - INFO - Found 1871 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-service
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - INFO - Extracted 1762 Service definitions
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - INFO - Found 1779 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-dao
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - INFO - Extracted 1741 DAO definitions
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: AbTestInfoService -> ToAbTestInfo
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: CityLevelService -> ToCityLevel
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberAntiJoinService -> TdGoodNumberAntiJoin
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidCostService -> TdGoodNumberCombinePidCost
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidInfoService -> ToGoodNumberCombinePidInfo
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCommissionService -> TdGoodNumberCommission
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCpaCostService -> ToGoodNumberCpaCost
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderCostService -> TdGoodNumberOrderCost
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderService -> ToGoodNumberOrder
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberPidInfoService -> ToGoodNumberPidInfo
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberProductService -> ToGoodNumberProduct
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueNewService -> TdGoodNumberRevenueNew
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueService -> ToGoodNumberRevenue
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberSettlementFeeService -> ToGoodNumberSettlementFee
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberUpperService -> ToGoodNumberUpper
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: MonitorTemplateService -> ToMonitorTemplate
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountCityService -> TdGoodNumberCountCity
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountOperatorService -> TdGoodNumberCountOperator
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberPoolService -> ToGoodNumberPool
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberUserInfoService -> ToGoodNumberUserInfo
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdLandingPhoneNotOrderDiService -> TdLandingPhoneNotOrderDiDAO
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TmLandingMapDiService -> TmLandingMapDiDAO
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubChannelConsumeDiService -> SubChannelConsumeDiDAO
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubStatCostService -> SubStatCostDAO
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TouTiaoBeaconAPIService -> TouTiaoBeaconAPIDAO
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTOperationalIndicatorsMonitorService -> TTOperationalIndicatorsMonitorDAO
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTWeekDivideService -> TTWeekDivideDaoDi
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdAppCostAnalyseDiService -> TdAppCostResultAnalyseDiDao
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToSalecardCallOutDIService -> ToSalecardCallOutDIDAO
+2026-01-19 14:45:11 - src.extractors.service_dao_extractor - INFO - Merged 1733 Service-DAO mappings
+2026-01-19 14:45:12 - src.core.database - INFO - Table truncated: service_info
+2026-01-19 14:45:13 - src.core.database - INFO - Table truncated: dao_info
+2026-01-19 14:45:14 - src.core.database - INFO - Table truncated: service_dao_info
+2026-01-19 14:45:16 - src.scheduler.pipeline - INFO - Inserted 1762 service records
+2026-01-19 14:45:17 - src.scheduler.pipeline - INFO - Inserted 1741 DAO records
+2026-01-19 14:45:19 - src.scheduler.pipeline - INFO - Inserted 1733 service-DAO mapping records
+2026-01-19 14:45:19 - src.scheduler.pipeline - INFO - Service-DAO extraction completed successfully
+2026-01-19 14:45:19 - src.scheduler.pipeline - INFO - Starting lineage extraction
+2026-01-19 14:45:19 - src.scheduler.pipeline - INFO - Initializing Service cache from database
+2026-01-19 14:45:19 - src.extractors.lineage_extractor - INFO - Service cache initialized: 1655 mappings loaded
+2026-01-19 14:45:19 - src.extractors.lineage_extractor - INFO - Extracting lineage from 7 repositories
+2026-01-19 14:45:19 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-salecard
+2026-01-19 14:45:25 - src.extractors.lineage_extractor - INFO - Extracted 1552 lineage relationships from dw-scope-salecard
+2026-01-19 14:45:25 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-landingpage
+2026-01-19 14:45:26 - src.extractors.lineage_extractor - INFO - Extracted 364 lineage relationships from dw-scope-landingpage
+2026-01-19 14:45:26 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-media
+2026-01-19 14:45:27 - src.extractors.lineage_extractor - INFO - Extracted 494 lineage relationships from dw-scope-media
+2026-01-19 14:45:27 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-finance
+2026-01-19 14:45:28 - src.extractors.lineage_extractor - INFO - Extracted 497 lineage relationships from dw-scope-finance
+2026-01-19 14:45:28 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-useroperation
+2026-01-19 14:45:28 - src.extractors.lineage_extractor - INFO - Extracted 72 lineage relationships from dw-scope-useroperation
+2026-01-19 14:45:28 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-newenegry
+2026-01-19 14:45:31 - src.extractors.lineage_extractor - INFO - Extracted 1463 lineage relationships from dw-scope-newenegry
+2026-01-19 14:45:31 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-data-warehouse
+2026-01-19 14:45:32 - src.extractors.lineage_extractor - INFO - Extracted 257 lineage relationships from dw-scope-data-warehouse
+2026-01-19 14:45:32 - src.extractors.lineage_extractor - INFO - Total lineage relationships: 4699 (4696 unique)
+2026-01-19 14:45:32 - src.extractors.lineage_extractor - INFO - Deduplicated to 3421 unique lineage relationships
+2026-01-19 14:45:32 - src.core.database - INFO - Table truncated: table_lineage_scala
+2026-01-19 14:45:35 - src.scheduler.pipeline - INFO - Inserted 3421 lineage records
+2026-01-19 14:45:35 - src.scheduler.pipeline - INFO - Lineage extraction completed successfully
+2026-01-19 14:45:35 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:45:35 - src.scheduler.pipeline - INFO - Full pipeline completed successfully in 38.25s
+2026-01-19 14:45:35 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:49:48 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 14:49:48 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 14:49:48 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 14:49:48 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 14:49:52 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+2026-01-19 14:49:52 - src.git_sync.credential_manager - WARNING - Encryption key not found: config/secret.key
+2026-01-19 14:49:52 - src.core.cache - INFO - TTL Cache initialized with 1800s TTL
+2026-01-19 14:49:52 - src.scheduler.pipeline - INFO - Pipeline scheduler initialized
+2026-01-19 14:49:52 - src.scheduler.pipeline - INFO - Pipeline scheduled to run daily at 03:00
+2026-01-19 14:49:52 - src.scheduler.pipeline - INFO - Running pipeline immediately on startup
+2026-01-19 14:49:52 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:49:52 - src.scheduler.pipeline - INFO - Starting full pipeline execution
+2026-01-19 14:49:52 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:49:52 - src.scheduler.pipeline - INFO - Starting Git synchronization
+2026-01-19 14:49:52 - src.git_sync.sync_manager - INFO - Syncing repository: dw-analytics-framework
+2026-01-19 14:49:52 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-analytics-framework
+2026-01-19 14:49:52 - src.web.callbacks.query - INFO - Query callbacks initialized
+2026-01-19 14:49:52 - src.web.callbacks.interaction - INFO - Interaction callbacks initialized
+2026-01-19 14:49:52 - src.web.app - INFO - Dash application created
+2026-01-19 14:49:52 - src.web.app - INFO - Starting web application on port 8051
+2026-01-19 14:49:52 - dash.dash - INFO - Dash is running on http://0.0.0.0:8051/
+
+2026-01-19 14:49:52 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8051
+ * Running on http://192.168.131.17:8051
+2026-01-19 14:49:52 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-19 14:49:54 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-analytics-framework
+2026-01-19 14:49:54 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-salecard
+2026-01-19 14:49:54 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-salecard
+2026-01-19 14:49:55 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-salecard
+2026-01-19 14:49:55 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-mcn
+2026-01-19 14:49:55 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-mcn
+2026-01-19 14:49:57 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-mcn
+2026-01-19 14:49:57 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-finance
+2026-01-19 14:49:57 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-finance
+2026-01-19 14:49:59 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-finance
+2026-01-19 14:49:59 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-landingpage
+2026-01-19 14:49:59 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-landingpage
+2026-01-19 14:50:00 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-landingpage
+2026-01-19 14:50:00 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-media
+2026-01-19 14:50:00 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-media
+2026-01-19 14:50:02 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-media
+2026-01-19 14:50:02 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-newenegry
+2026-01-19 14:50:02 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-newenegry
+2026-01-19 14:50:03 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-newenegry
+2026-01-19 14:50:03 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-useroperation
+2026-01-19 14:50:03 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-useroperation
+2026-01-19 14:50:05 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-useroperation
+2026-01-19 14:50:05 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-data-warehouse
+2026-01-19 14:50:05 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 14:50:06 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 14:50:06 - src.git_sync.sync_manager - INFO - Sync completed: 9/9 repositories successful
+2026-01-19 14:50:06 - src.scheduler.pipeline - INFO - Git sync completed: 9/9 successful
+2026-01-19 14:50:06 - src.scheduler.pipeline - INFO - Starting Service-DAO extraction
+2026-01-19 14:50:06 - src.extractors.service_dao_extractor - INFO - Extracting Service-DAO information from ./my_local_repo/dw-analytics-framework
+2026-01-19 14:50:06 - src.extractors.service_dao_extractor - INFO - Found 1871 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-service
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - INFO - Extracted 1762 Service definitions
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - INFO - Found 1779 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-dao
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - INFO - Extracted 1741 DAO definitions
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: AbTestInfoService -> ToAbTestInfo
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: CityLevelService -> ToCityLevel
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberAntiJoinService -> TdGoodNumberAntiJoin
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidCostService -> TdGoodNumberCombinePidCost
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidInfoService -> ToGoodNumberCombinePidInfo
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCommissionService -> TdGoodNumberCommission
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCpaCostService -> ToGoodNumberCpaCost
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderCostService -> TdGoodNumberOrderCost
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderService -> ToGoodNumberOrder
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberPidInfoService -> ToGoodNumberPidInfo
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberProductService -> ToGoodNumberProduct
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueNewService -> TdGoodNumberRevenueNew
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueService -> ToGoodNumberRevenue
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberSettlementFeeService -> ToGoodNumberSettlementFee
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberUpperService -> ToGoodNumberUpper
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: MonitorTemplateService -> ToMonitorTemplate
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountCityService -> TdGoodNumberCountCity
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountOperatorService -> TdGoodNumberCountOperator
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberPoolService -> ToGoodNumberPool
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberUserInfoService -> ToGoodNumberUserInfo
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdLandingPhoneNotOrderDiService -> TdLandingPhoneNotOrderDiDAO
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TmLandingMapDiService -> TmLandingMapDiDAO
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubChannelConsumeDiService -> SubChannelConsumeDiDAO
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubStatCostService -> SubStatCostDAO
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TouTiaoBeaconAPIService -> TouTiaoBeaconAPIDAO
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTOperationalIndicatorsMonitorService -> TTOperationalIndicatorsMonitorDAO
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTWeekDivideService -> TTWeekDivideDaoDi
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdAppCostAnalyseDiService -> TdAppCostResultAnalyseDiDao
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToSalecardCallOutDIService -> ToSalecardCallOutDIDAO
+2026-01-19 14:50:07 - src.extractors.service_dao_extractor - INFO - Merged 1733 Service-DAO mappings
+2026-01-19 14:50:07 - src.core.database - INFO - Table truncated: service_info
+2026-01-19 14:50:08 - src.core.database - INFO - Table truncated: dao_info
+2026-01-19 14:50:09 - src.core.database - INFO - Table truncated: service_dao_info
+2026-01-19 14:50:11 - src.scheduler.pipeline - INFO - Inserted 1762 service records
+2026-01-19 14:50:12 - src.scheduler.pipeline - INFO - Inserted 1741 DAO records
+2026-01-19 14:50:14 - src.scheduler.pipeline - INFO - Inserted 1733 service-DAO mapping records
+2026-01-19 14:50:14 - src.scheduler.pipeline - INFO - Service-DAO extraction completed successfully
+2026-01-19 14:50:14 - src.scheduler.pipeline - INFO - Starting lineage extraction
+2026-01-19 14:50:14 - src.scheduler.pipeline - INFO - Initializing Service cache from database
+2026-01-19 14:50:14 - src.extractors.lineage_extractor - INFO - Service cache initialized: 1655 mappings loaded
+2026-01-19 14:50:14 - src.extractors.lineage_extractor - INFO - Extracting lineage from 7 repositories
+2026-01-19 14:50:14 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-salecard
+2026-01-19 14:50:17 - src.extractors.lineage_extractor - INFO - Extracted 1552 lineage relationships from dw-scope-salecard
+2026-01-19 14:50:17 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-landingpage
+2026-01-19 14:50:18 - src.extractors.lineage_extractor - INFO - Extracted 364 lineage relationships from dw-scope-landingpage
+2026-01-19 14:50:18 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-media
+2026-01-19 14:50:18 - src.extractors.lineage_extractor - INFO - Extracted 494 lineage relationships from dw-scope-media
+2026-01-19 14:50:18 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-finance
+2026-01-19 14:50:19 - src.extractors.lineage_extractor - INFO - Extracted 497 lineage relationships from dw-scope-finance
+2026-01-19 14:50:19 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-useroperation
+2026-01-19 14:50:19 - src.extractors.lineage_extractor - INFO - Extracted 72 lineage relationships from dw-scope-useroperation
+2026-01-19 14:50:19 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-newenegry
+2026-01-19 14:50:22 - src.extractors.lineage_extractor - INFO - Extracted 1463 lineage relationships from dw-scope-newenegry
+2026-01-19 14:50:22 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-data-warehouse
+2026-01-19 14:50:23 - src.extractors.lineage_extractor - INFO - Extracted 257 lineage relationships from dw-scope-data-warehouse
+2026-01-19 14:50:23 - src.extractors.lineage_extractor - INFO - Total lineage relationships: 4699 (4696 unique)
+2026-01-19 14:50:23 - src.extractors.lineage_extractor - INFO - Deduplicated to 3421 unique lineage relationships
+2026-01-19 14:50:23 - src.core.database - INFO - Table truncated: table_lineage_scala
+2026-01-19 14:50:26 - src.scheduler.pipeline - INFO - Inserted 3421 lineage records
+2026-01-19 14:50:26 - src.scheduler.pipeline - INFO - Lineage extraction completed successfully
+2026-01-19 14:50:26 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:50:26 - src.scheduler.pipeline - INFO - Full pipeline completed successfully in 34.13s
+2026-01-19 14:50:26 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:59:35 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 14:59:35 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 14:59:35 - root - INFO - Logging initialized: log/vg.log (max: 10485760 bytes, backups: 5)
+2026-01-19 14:59:35 - root - WARNING - Configuration file not found: config/git_config.ini
+2026-01-19 14:59:39 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+2026-01-19 14:59:39 - src.core.cache - INFO - TTL Cache initialized with 1800s TTL
+2026-01-19 14:59:39 - src.core.database - INFO - Database pool initialized: service_dao@localhost
+2026-01-19 14:59:39 - src.git_sync.credential_manager - WARNING - Encryption key not found: config/secret.key
+2026-01-19 14:59:39 - src.scheduler.pipeline - INFO - Pipeline scheduler initialized
+2026-01-19 14:59:39 - src.scheduler.pipeline - INFO - Pipeline scheduled to run daily at 03:00
+2026-01-19 14:59:39 - src.scheduler.pipeline - INFO - Running pipeline immediately on startup
+2026-01-19 14:59:39 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:59:39 - src.scheduler.pipeline - INFO - Starting full pipeline execution
+2026-01-19 14:59:39 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 14:59:39 - src.scheduler.pipeline - INFO - Starting Git synchronization
+2026-01-19 14:59:39 - src.git_sync.sync_manager - INFO - Syncing repository: dw-analytics-framework
+2026-01-19 14:59:39 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-analytics-framework
+2026-01-19 14:59:40 - src.web.callbacks.query - INFO - Query callbacks initialized
+2026-01-19 14:59:40 - src.web.callbacks.interaction - INFO - Interaction callbacks initialized
+2026-01-19 14:59:40 - src.web.app - INFO - Dash application created
+2026-01-19 14:59:40 - src.web.app - INFO - Starting web application on port 8051
+2026-01-19 14:59:40 - dash.dash - INFO - Dash is running on http://0.0.0.0:8051/
+
+2026-01-19 14:59:40 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8051
+ * Running on http://192.168.131.17:8051
+2026-01-19 14:59:40 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-19 14:59:41 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-analytics-framework
+2026-01-19 14:59:41 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-salecard
+2026-01-19 14:59:41 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-salecard
+2026-01-19 14:59:43 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-salecard
+2026-01-19 14:59:43 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-mcn
+2026-01-19 14:59:43 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-mcn
+2026-01-19 14:59:44 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-mcn
+2026-01-19 14:59:44 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-finance
+2026-01-19 14:59:44 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-finance
+2026-01-19 14:59:46 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-finance
+2026-01-19 14:59:46 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-landingpage
+2026-01-19 14:59:46 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-landingpage
+2026-01-19 14:59:47 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-landingpage
+2026-01-19 14:59:47 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-media
+2026-01-19 14:59:47 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-media
+2026-01-19 14:59:49 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-media
+2026-01-19 14:59:49 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-newenegry
+2026-01-19 14:59:49 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-newenegry
+2026-01-19 14:59:51 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-newenegry
+2026-01-19 14:59:51 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-useroperation
+2026-01-19 14:59:51 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-useroperation
+2026-01-19 14:59:52 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-useroperation
+2026-01-19 14:59:52 - src.git_sync.sync_manager - INFO - Syncing repository: dw-scope-data-warehouse
+2026-01-19 14:59:52 - src.git_sync.sync_manager - INFO - Pulling repository: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 14:59:54 - src.git_sync.sync_manager - INFO - Repository updated: ./my_local_repo\dw-scope-data-warehouse
+2026-01-19 14:59:54 - src.git_sync.sync_manager - INFO - Sync completed: 9/9 repositories successful
+2026-01-19 14:59:54 - src.scheduler.pipeline - INFO - Git sync completed: 9/9 successful
+2026-01-19 14:59:54 - src.scheduler.pipeline - INFO - Starting Service-DAO extraction
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - INFO - Extracting Service-DAO information from ./my_local_repo/dw-analytics-framework
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - INFO - Found 1871 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-service
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - INFO - Extracted 1762 Service definitions
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - INFO - Found 1779 Scala files in ./my_local_repo/dw-analytics-framework\dw-analytics-dao
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - INFO - Extracted 1741 DAO definitions
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: AbTestInfoService -> ToAbTestInfo
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: CityLevelService -> ToCityLevel
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberAntiJoinService -> TdGoodNumberAntiJoin
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidCostService -> TdGoodNumberCombinePidCost
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCombinePidInfoService -> ToGoodNumberCombinePidInfo
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCommissionService -> TdGoodNumberCommission
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberCpaCostService -> ToGoodNumberCpaCost
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderCostService -> TdGoodNumberOrderCost
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberOrderService -> ToGoodNumberOrder
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberPidInfoService -> ToGoodNumberPidInfo
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberProductService -> ToGoodNumberProduct
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueNewService -> TdGoodNumberRevenueNew
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberRevenueService -> ToGoodNumberRevenue
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberSettlementFeeService -> ToGoodNumberSettlementFee
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: GoodNumberUpperService -> ToGoodNumberUpper
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: MonitorTemplateService -> ToMonitorTemplate
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountCityService -> TdGoodNumberCountCity
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdGoodNumberCountOperatorService -> TdGoodNumberCountOperator
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberPoolService -> ToGoodNumberPool
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToGoodNumberUserInfoService -> ToGoodNumberUserInfo
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdLandingPhoneNotOrderDiService -> TdLandingPhoneNotOrderDiDAO
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TmLandingMapDiService -> TmLandingMapDiDAO
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubChannelConsumeDiService -> SubChannelConsumeDiDAO
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: SubStatCostService -> SubStatCostDAO
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TouTiaoBeaconAPIService -> TouTiaoBeaconAPIDAO
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTOperationalIndicatorsMonitorService -> TTOperationalIndicatorsMonitorDAO
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TTWeekDivideService -> TTWeekDivideDaoDi
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: TdAppCostAnalyseDiService -> TdAppCostResultAnalyseDiDao
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - WARNING - DAO not found for Service: ToSalecardCallOutDIService -> ToSalecardCallOutDIDAO
+2026-01-19 14:59:54 - src.extractors.service_dao_extractor - INFO - Merged 1733 Service-DAO mappings
+2026-01-19 14:59:55 - src.core.database - INFO - Table truncated: service_info
+2026-01-19 14:59:55 - src.core.database - INFO - Table truncated: dao_info
+2026-01-19 14:59:56 - src.core.database - INFO - Table truncated: service_dao_info
+2026-01-19 14:59:58 - src.scheduler.pipeline - INFO - Inserted 1762 service records
+2026-01-19 15:00:00 - src.scheduler.pipeline - INFO - Inserted 1741 DAO records
+2026-01-19 15:00:01 - src.scheduler.pipeline - INFO - Inserted 1733 service-DAO mapping records
+2026-01-19 15:00:01 - src.scheduler.pipeline - INFO - Service-DAO extraction completed successfully
+2026-01-19 15:00:01 - src.scheduler.pipeline - INFO - Starting lineage extraction
+2026-01-19 15:00:01 - src.scheduler.pipeline - INFO - Initializing Service cache from database
+2026-01-19 15:00:01 - src.extractors.lineage_extractor - INFO - Service cache initialized: 1655 mappings loaded
+2026-01-19 15:00:01 - src.extractors.lineage_extractor - INFO - Extracting lineage from 7 repositories
+2026-01-19 15:00:01 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-salecard
+2026-01-19 15:00:04 - src.extractors.lineage_extractor - INFO - Extracted 1552 lineage relationships from dw-scope-salecard
+2026-01-19 15:00:04 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-landingpage
+2026-01-19 15:00:05 - src.extractors.lineage_extractor - INFO - Extracted 364 lineage relationships from dw-scope-landingpage
+2026-01-19 15:00:05 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-media
+2026-01-19 15:00:05 - src.extractors.lineage_extractor - INFO - Extracted 494 lineage relationships from dw-scope-media
+2026-01-19 15:00:05 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-finance
+2026-01-19 15:00:06 - src.extractors.lineage_extractor - INFO - Extracted 497 lineage relationships from dw-scope-finance
+2026-01-19 15:00:06 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-useroperation
+2026-01-19 15:00:06 - src.extractors.lineage_extractor - INFO - Extracted 72 lineage relationships from dw-scope-useroperation
+2026-01-19 15:00:06 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-newenegry
+2026-01-19 15:00:10 - src.extractors.lineage_extractor - INFO - Extracted 1463 lineage relationships from dw-scope-newenegry
+2026-01-19 15:00:10 - src.extractors.lineage_extractor - INFO - Extracting lineage from dw-scope-data-warehouse
+2026-01-19 15:00:10 - src.extractors.lineage_extractor - INFO - Extracted 257 lineage relationships from dw-scope-data-warehouse
+2026-01-19 15:00:10 - src.extractors.lineage_extractor - INFO - Total lineage relationships: 4699 (4696 unique)
+2026-01-19 15:00:10 - src.extractors.lineage_extractor - INFO - Deduplicated to 3421 unique lineage relationships
+2026-01-19 15:00:11 - src.core.database - INFO - Table truncated: table_lineage_scala
+2026-01-19 15:00:14 - src.scheduler.pipeline - INFO - Inserted 3421 lineage records
+2026-01-19 15:00:14 - src.scheduler.pipeline - INFO - Lineage extraction completed successfully
+2026-01-19 15:00:14 - src.scheduler.pipeline - INFO - ================================================================================
+2026-01-19 15:00:14 - src.scheduler.pipeline - INFO - Full pipeline completed successfully in 34.04s
+2026-01-19 15:00:14 - src.scheduler.pipeline - INFO - ================================================================================

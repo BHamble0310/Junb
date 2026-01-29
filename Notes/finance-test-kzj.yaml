@@ -1,0 +1,380 @@
+gradle:
+  name: 保险/保险业务-kzj
+  desc: 保险业务azkaban任务-kzj
+azkaban:
+  config:
+    retry: 2
+    email: shuyw@gzjunbo.net
+  driver:
+    memory: 5G
+  executor:
+    memory: 3G
+    executors: 3
+    cores: 3
+app:
+  author: 未知
+  version: 1.0.0
+  date: '2025-01-01'
+  alert:
+    open: true
+    type: feishu
+    config:
+      feishu:
+        token: 0e4e1ce5-3352-4d41-b013-bb1d6916a557
+        keyword: 分析告警
+        at: []
+flows:
+- name: aliyun-oss-to-idc
+  config:
+    retry: 0
+    email: shuyw@gzjunbo.net
+  app:
+    deploy-mode: client
+  nodes:
+  - name: AliyunOssDataToIdc
+    job:
+      name: 测试-郭圳南
+    app:
+      name: AliyunOssDataToIdc
+      param: --start-time last30 --end-time now
+      author: 郭圳南
+    driver:
+      memory: 5G
+    executor:
+      memory: 5G
+      executors: 6
+      cores: 6
+- name: clue-push
+  config:
+    retry: 0
+    email: shuyw@gzjunbo.net
+  app:
+    deploy-mode: client
+  nodes:
+  - name: insurance-order-Info-2022
+    job:
+      name: 泰康保险订单表清洗-邝灼均
+    app:
+      name: ScopeInsuranceOrderInfo
+      param: --start-time 2022-05-01 --end-time 2022-12-31
+      author: 邝灼均,郭圳南
+    driver:
+      memory: 20G
+    executor:
+      memory: 20G
+      executors: 6
+      cores: 5
+  - name: insurance-order-Info-2023
+    job:
+      name: 泰康保险订单表清洗-邝灼均
+    app:
+      name: ScopeInsuranceOrderInfo
+      param: --start-time 2023-01-01 --end-time 2023-12-31
+      author: 邝灼均,郭圳南
+    driver:
+      memory: 20G
+    executor:
+      memory: 20G
+      executors: 6
+      cores: 5
+  - name: insurance-order-Info-202406
+    job:
+      name: 泰康保险订单表清洗-邝灼均
+    app:
+      name: ScopeInsuranceOrderInfo
+      param: --start-time 2024-01-01 --end-time 2024-06-30
+      author: 邝灼均,郭圳南
+    driver:
+      memory: 20G
+    executor:
+      memory: 20G
+      executors: 6
+      cores: 5
+  - name: insurance-order-Info-now
+    job:
+      name: 泰康保险订单表清洗-邝灼均
+    app:
+      name: ScopeInsuranceOrderInfo
+      param: --start-time 2024-07-01 --end-time now
+      author: 邝灼均,郭圳南
+    driver:
+      memory: 20G
+    executor:
+      memory: 20G
+      executors: 6
+      cores: 5
+  - name: clue-push
+    job:
+      name: 线索推送-邝灼均
+    app:
+      name: ScopeInsuranceClueStatPush
+      param: --start-time last30 --end-time last1
+      author: 邝灼均,郭圳南
+    depends-on:
+    - insurance-order-Info-2022
+    - insurance-order-Info-2023
+    - insurance-order-Info-202406
+    - insurance-order-Info-now
+    driver:
+      memory: 20G
+    executor:
+      memory: 20G
+      executors: 6
+      cores: 5
+- name: clue-test-run
+  config:
+    retry: 0
+    email: shuyw@gzjunbo.net
+  app:
+    deploy-mode: client
+  nodes:
+  - name: clue-test-run
+    job:
+      name: 线索推送-邝灼均
+    app:
+      name: InsuranceRun
+      param: --start-time last1 --end-time last1
+      author: 邝灼均,郭圳南
+    driver:
+      memory: 5G
+    executor:
+      memory: 10G
+      executors: 8
+      cores: 5
+- name: insurance-inside-user
+  config:
+    retry: 0
+    email: shuyw@gzjunbo.net
+  app:
+    deploy-mode: client
+  nodes:
+  - name: insurance-inside-user
+    job:
+      name: 内部用户信息库-邝灼均
+    app:
+      name: ScopeInsideUserInfo
+      param: --start-time last10 --end-time last1
+      author: 邝灼均,郭圳南
+    driver:
+      memory: 5G
+    executor:
+      memory: 5G
+      executors: 6
+      cores: 6
+- name: insurance-order-wide-table
+  config:
+    retry: 0
+    email: shuyw@gzjunbo.net
+  app:
+    deploy-mode: client
+  nodes:
+  - name: insurance-user-info
+    job:
+      name: 保险用户信息库-邝灼均
+    app:
+      name: ScopeInsuranceUserInfo
+      param: --start-time now --end-time now
+      author: 邝灼均,郭圳南
+    driver:
+      memory: 5G
+    executor:
+      memory: 5G
+      executors: 6
+      cores: 6
+  - name: insurance-trade-info
+    job:
+      name: 保险支付信息-邝灼均
+    app:
+      name: ScopeInsuranceTradeInfo
+      param: --start-time now --end-time now
+      author: 邝灼均,郭圳南
+    driver:
+      memory: 5G
+    executor:
+      memory: 5G
+      executors: 6
+      cores: 6
+  - name: insurance-order-wide-table-now
+    job:
+      name: 保险订单宽表-邝灼均
+    app:
+      name: ScopeInsuranceOrderWideTable
+      param: --start-time 2025-01-01 --end-time now
+      author: 邝灼均,郭圳南
+    depends-on:
+    - insurance-user-info
+    - insurance-trade-info
+    driver:
+      memory: 10G
+    executor:
+      memory: 10G
+      executors: 8
+      cores: 5
+  - name: insurance-order-wide-table-2024-12
+    job:
+      name: 保险订单宽表-邝灼均
+    app:
+      name: ScopeInsuranceOrderWideTable
+      param: --start-time 2024-07-01 --end-time 2024-12-31
+      author: 邝灼均,郭圳南
+    depends-on:
+    - insurance-user-info
+    - insurance-trade-info
+    driver:
+      memory: 10G
+    executor:
+      memory: 10G
+      executors: 8
+      cores: 5
+  - name: insurance-order-wide-table-2024-06
+    job:
+      name: 保险订单宽表-邝灼均
+    app:
+      name: ScopeInsuranceOrderWideTable
+      param: --start-time 2024-01-01 --end-time 2024-06-30
+      author: 邝灼均,郭圳南
+    depends-on:
+    - insurance-user-info
+    - insurance-trade-info
+    driver:
+      memory: 10G
+    executor:
+      memory: 10G
+      executors: 8
+      cores: 5
+  - name: insurance-order-wide-table-2023
+    job:
+      name: 保险订单宽表-邝灼均
+    app:
+      name: ScopeInsuranceOrderWideTable
+      param: --start-time 2023-01-01 --end-time 2023-12-31
+      author: 邝灼均,郭圳南
+    depends-on:
+    - insurance-user-info
+    - insurance-trade-info
+    driver:
+      memory: 10G
+    executor:
+      memory: 10G
+      executors: 8
+      cores: 5
+  - name: insurance-order-wide-table-distinct
+    job:
+      name: 保险订单宽表-去重-伍将
+    app:
+      name: ScopeInsuranceOrderWideTableDistinct
+      param: --start-time ${start_time} --end-time ${end_time}
+      author: 伍将,郭圳南
+    depends-on:
+    - insurance-order-wide-table-now
+    - insurance-order-wide-table-2024-06
+    - insurance-order-wide-table-2023
+    driver:
+      memory: 5G
+    executor:
+      memory: 10G
+      executors: 5
+      cores: 5
+  - name: insurance-clue-wide-table
+    job:
+      name: 保险线索宽表-伍将
+    app:
+      name: ScopeInsuranceClueWideTable
+      param: --start-time ${start_time} --end-time ${end_time}
+      author: 伍将,郭圳南
+    depends-on:
+    - insurance-order-wide-table-distinct
+    driver:
+      memory: 8G
+    executor:
+      memory: 20G
+      executors: 8
+      cores: 5
+  - name: insurance-clue-report-di
+    job:
+      name: 保险线索日报表-伍将
+    app:
+      name: ScopeInsuranceClueReportDi
+      param: --start-time ${start_time} --end-time ${end_time}
+      author: 伍将,郭圳南
+    depends-on:
+    - insurance-clue-wide-table
+    driver:
+      memory: 8G
+    executor:
+      memory: 15G
+      executors: 8
+      cores: 3
+- name: out-call-ai-mode-statistics
+  config:
+    retry: 2
+    email: shuyw@gzjunbo.net
+  app:
+    deploy-mode: client
+  nodes:
+  - name: ScopeOutCallAiModeTrainData
+    job:
+      name: 外呼ai训练数据-郭圳南
+    app:
+      name: ScopeOutCallAiModeTrainData
+      param: --start-time last5 --end-time now
+      author: 郭圳南
+    driver:
+      memory: 5G
+    executor:
+      memory: 5G
+      executors: 6
+      cores: 6
+  - name: ScopeOutCallAiModeStatistics
+    job:
+      name: 外呼ai数据统计-郭圳南
+    app:
+      name: ScopeOutCallAiModeStatistics
+      param: --start-time last5 --end-time now
+      author: 郭圳南
+    driver:
+      memory: 5G
+    executor:
+      memory: 5G
+      executors: 6
+      cores: 6
+- name: ScopeTkInsuranceOrder
+  config:
+    retry: 0
+    email: shuyw@gzjunbo.net
+  app:
+    deploy-mode: client
+  nodes:
+  - name: ScopeTkInsuranceOrder
+    job:
+      name: 保险短信订单表-郭圳南
+    app:
+      name: ScopeTkInsuranceOrder
+      param: --start-time last30 --end-time now
+      author: 郭圳南
+    driver:
+      memory: 5G
+    executor:
+      memory: 5G
+      executors: 6
+      cores: 6
+- name: TestApp
+  config:
+    retry: 0
+    email: shuyw@gzjunbo.net
+  app:
+    deploy-mode: client
+  nodes:
+  - name: TestApp
+    job:
+      name: 测试-郭圳南
+    app:
+      name: TestApp
+      param: --start-time last5 --end-time now
+      author: 郭圳南
+    driver:
+      memory: 5G
+    executor:
+      memory: 5G
+      executors: 6
+      cores: 6
